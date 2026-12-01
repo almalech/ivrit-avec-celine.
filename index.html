@@ -116,7 +116,7 @@ header p{font-size:14px;color:#fffaf7;max-width:72%;line-height:1.5}
 .v19-header{background:#ffffffd9;text-align:center;padding:17px 10px 11px;position:relative;z-index:2}
 .v19-header p{margin:5px;font-size:13px;color:#67566b}.v19-header h2{margin:4px 0;font-size:25px;color:#584467}.v19-duo{display:flex;align-items:center;justify-content:center;gap:15px;margin:10px auto}.v19-duo img{width:68px;height:68px;object-fit:contain;border-radius:50%;background:white;border:3px solid white;box-shadow:0 5px 12px #8885}.v19-duo span{font-size:23px}.v19-mynav{display:flex;gap:8px;justify-content:center}.v19-light{background:#fff;border:1px solid #dcbeda;border-radius:12px;padding:8px;font-size:12px;color:#704a70}
 .v19-scroll{height:min(55vh,520px);min-height:310px;overflow-y:auto;overscroll-behavior:contain;scroll-behavior:smooth;scrollbar-width:thin}.v19-landscape{height:2340px;position:relative;background:var(--v19-bg);overflow:hidden}.v19-landscape:before{content:' ';position:absolute;inset:0;background:radial-gradient(ellipse at 20% 24%,#fff8,transparent 24%),radial-gradient(ellipse at 79% 71%,#fff7,transparent 30%);pointer-events:none}.v19-decor{position:absolute;font-size:38px;filter:drop-shadow(2px 6px 4px #64646455)}.v19-path{position:absolute;inset:0;width:100%;height:2320px;pointer-events:none}.v19-node{position:absolute;transform:translate(-50%,-50%);width:60px;height:60px;border-radius:50%;border:4px solid white;background:linear-gradient(150deg,#d5d1d9,#aaabb9);box-shadow:0 5px 0 #766b7959,0 8px 16px #4445;color:white;font-weight:900;font-size:19px;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center}.v19-node.cleared{background:linear-gradient(160deg,#ffcf62,#ee8b79)}.v19-node.active{background:linear-gradient(150deg,#e891db,#9d58a9);outline:6px solid #fffc;box-shadow:0 0 0 10px #ffffff55,0 8px 18px #a149bb88;animation:v19pulse 1.8s ease-in-out infinite}.v19-node small{font-size:10px}.v19-node:disabled{opacity:.72}@keyframes v19pulse{50%{transform:translate(-50%,-50%) scale(1.12)}}.v19-footer{background:#ffffffed;text-align:center;padding:12px}.v19-footer span{font-size:12px;color:#786a77}.v19-footer .btn{display:block;margin:10px auto 3px;max-width:300px}.v19-export-box{position:fixed;inset:0;background:#29202c99;z-index:99999;display:flex;align-items:center;justify-content:center;padding:16px}.v19-export-card{background:white;border-radius:18px;padding:18px;width:min(100%,520px);box-shadow:0 12px 50px #0004}.v19-export-card textarea{display:block;width:100%;height:34vh;min-height:160px;border:1px solid #c5a4c5;border-radius:9px;padding:9px;resize:vertical;font-size:13px}.v19-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.v19-actions button{flex:1}
-</style></head><body><header><div style="max-width:690px;margin:auto"><div style="font-size:12px;color:#F7E4EA;font-weight:700">L’AVENTURE DE TON HÉBREU</div><h1>Ivrit avec Céline ✨</h1><p>Chaque jour, un mot de plus. Chaque mot, une victoire.</p></div></header><div class="wrap"><nav class="tabs" id="tabs"><button class="active" data-tab="adventure">✨ Mon aventure</button><button data-tab="home">Accueil classique</button><button data-tab="learn">🧠 J’apprends</button><button data-tab="daily">🗣️ Mots du quotidien</button><button data-tab="situations">Situations</button><button data-tab="words">Vocabulaire</button><button data-tab="quiz">Exercices</button><button data-tab="roles">🎭 Jeux de rôle</button><button data-tab="memory">Associations 🎯</button><button data-tab="mystery">🧩 Verbe mystère</button><button data-tab="survival">🏆 Zéro faute</button><button data-tab="review">Révisions</button><button data-tab="progress">Progrès</button></nav><main id="app"></main><footer>Version 20 · Tes progrès restent enregistrés · ✨</footer></div><script>
+</style></head><body><header><div style="max-width:690px;margin:auto"><div style="font-size:12px;color:#F7E4EA;font-weight:700">L’AVENTURE DE TON HÉBREU</div><h1>Ivrit avec Céline ✨</h1><p>Chaque jour, un mot de plus. Chaque mot, une victoire.</p></div></header><div class="wrap"><nav class="tabs" id="tabs"><button class="active" data-tab="adventure">✨ Mon aventure</button><button data-tab="home">Accueil classique</button><button data-tab="learn">🧠 J’apprends</button><button data-tab="daily">🗣️ Mots du quotidien</button><button data-tab="situations">Situations</button><button data-tab="words">Vocabulaire</button><button data-tab="quiz">Exercices</button><button data-tab="roles">🎭 Jeux de rôle</button><button data-tab="memory">Associations 🎯</button><button data-tab="mystery">🧩 Verbe mystère</button><button data-tab="survival">🏆 Zéro faute</button><button data-tab="review">Révisions</button><button data-tab="progress">Progrès</button></nav><main id="app"></main><footer>Version 27 · Tes progrès restent enregistrés · ✨</footer></div><script>
 const WORDS=[{"id":"tofess","he":"טופס","ph":"tofess","fr":"formulaire","cat":"Démarches","example":"אני צריכה למלא טופס","ep":"Ani tsrikha lemale tofess","ef":"Je dois remplir un formulaire"},{"id":"mismakh","he":"מסמך","ph":"mismakh","fr":"document","cat":"Démarches","example":"חסר לי מסמך","ep":"Khasser li mismakh","ef":"Il me manque un document"},{"id":"ishur","he":"אישור","ph":"ichour","fr":"attestation / autorisation","cat":"Démarches","example":"אני צריכה אישור","ep":"Ani tsrikha ichour","ef":"J'ai besoin d'une attestation"},{"id":"hekhzer","he":"החזר כספי","ph":"hekhzer kaspi","fr":"remboursement","cat":"Démarches","example":"אני מבקשת החזר כספי","ep":"Ani mevakeshet hekhzer kaspi","ef":"Je demande un remboursement"},{"id":"agra","he":"אגרה","ph":"agra","fr":"frais administratifs","cat":"Démarches","example":"כמה עולה האגרה?","ep":"Kama ola ha-agra?","ef":"Combien coûtent les frais administratifs ?"},{"id":"baalut","he":"בעלות","ph":"baalout","fr":"propriété","cat":"Démarches","example":"אני רוצה להעביר בעלות","ep":"Ani rotsa lehaavir baalout","ef":"Je veux transférer la propriété"},{"id":"lemale","he":"למלא","ph":"lemalé","fr":"remplir (un formulaire)","cat":"Démarches","example":"איפה צריך למלא?","ep":"Eifo tsarikh lemale?","ef":"Où faut-il remplir ?"},{"id":"lehatim","he":"לחתום","ph":"lakhtom","fr":"signer","cat":"Démarches","example":"איפה אני צריכה לחתום?","ep":"Eifo ani tsrikha lakhtom?","ef":"Où dois-je signer ?"},{"id":"levare","he":"לברר","ph":"levarèr","fr":"se renseigner / vérifier","cat":"Verbes à revoir","example":"אני רוצה לברר מה המחיר","ep":"Ani rotsa levarer ma hamekhir","ef":"Je veux me renseigner sur le prix"},{"id":"levater","he":"לוותר","ph":"levatèr","fr":"renoncer","cat":"Verbes à revoir","example":"אני לא רוצה לוותר","ep":"Ani lo rotsa levater","ef":"Je ne veux pas renoncer"},{"id":"lehitakhzev","he":"להתאכזב","ph":"lehitakhzèv","fr":"être déçu","cat":"Verbes à revoir","example":"אני לא רוצה להתאכזב","ep":"Ani lo rotsa lehitakhzev","ef":"Je ne veux pas être déçue"},{"id":"lehitakev","he":"להתעכב","ph":"lehitakèv","fr":"être retardé / prendre du retard","cat":"Verbes à revoir","example":"אני מתעכבת קצת","ep":"Ani mitakevet ktsat","ef":"Je prends un peu de retard"},{"id":"leakev","he":"לעכב","ph":"leakèv","fr":"retarder quelqu’un","cat":"Verbes à revoir","example":"אני לא רוצה לעכב אותך","ep":"Ani lo rotsa leakev otkha","ef":"Je ne veux pas te retarder"},{"id":"leshakhnea","he":"לשכנע","ph":"leshakhnéa","fr":"convaincre","cat":"Verbes à revoir","example":"היא שכנעה אותי","ep":"Hi shikhnea oti","ef":"Elle m'a convaincue"},{"id":"lehazmin","he":"להזמין","ph":"lehazmin","fr":"commander / réserver / inviter","cat":"Vie quotidienne","example":"אני רוצה להזמין תור","ep":"Ani rotsa lehazmin tor","ef":"Je veux prendre rendez-vous","female":"מזמינה","male":"מזמין"},{"id":"lehamlits","he":"להמליץ","ph":"lehamlits","fr":"recommander","cat":"Vie quotidienne","example":"אני ממליצה על הטיפול הזה","ep":"Ani mamlitsa al hatipoul haze","ef":"Je recommande ce soin","female":"ממליצה","male":"ממליץ"},{"id":"lehodia","he":"להודיע","ph":"lehodia","fr":"prévenir / informer","cat":"Vie quotidienne","example":"אני מודיעה למורה","ep":"Ani modia lamora","ef":"Je préviens la maîtresse"},{"id":"lehatsliah","he":"להצליח","ph":"lehatsliah","fr":"réussir","cat":"Vie quotidienne","example":"אני מצליחה לדבר בעברית","ep":"Ani matslikha ledaber beivrit","ef":"Je réussis à parler hébreu"},{"id":"cours_להתרכז","he":"להתרכז","ph":"lehitrakèz","fr":"Se concentrer","cat":"Cahier · 8 leçons","female":"מתרכזת","male":"מתרכז","past":"התרכזתי","phFemale":"mitrakézet","phMale":"mitrakèz","phPast":"hitrakazti","example":"","ep":"","ef":""},{"id":"cours_להסס","he":"להסס","ph":"lehasès","fr":"Hésiter","cat":"Cahier · 8 leçons","female":"מהססת","male":"מהסס","past":"היססתי","phFemale":"mehaséset","phMale":"mehasès","phPast":"hisasti","example":"","ep":"","ef":""},{"id":"cours_להתלונן","he":"להתלונן","ph":"lehitlonèn","fr":"Se plaindre","cat":"Cahier · 8 leçons","female":"מתלוננת","male":"מתלונן","past":"התלוננתי","phFemale":"mitlonénet","phMale":"mitlonèn","phPast":"hitlonanti","example":"","ep":"","ef":""},{"id":"cours_להתעקש","he":"להתעקש","ph":"lehitakèsh","fr":"Insister","cat":"Cahier · 8 leçons","female":"מתעקשת","male":"מתעקש","past":"התעקשתי","phFemale":"mitakéShet","phMale":"mitakèsh","phPast":"hitakash­ti","example":"","ep":"","ef":""},{"id":"cours_להבחין","he":"להבחין","ph":"lehavkhin","fr":"Remarquer, distinguer","cat":"Cahier · 8 leçons","female":"מבחינה","male":"מבחין","past":"הבחנתי","phFemale":"mavkhina","phMale":"mavkhin","phPast":"hivkhanti","example":"","ep":"","ef":""},{"id":"cours_להתמודד","he":"להתמודד","ph":"lehitmodèd","fr":"Faire face à","cat":"Cahier · 8 leçons","female":"מתמודדת","male":"מתמודד","past":"התמודדתי","phFemale":"mitmodédet","phMale":"mitmodèd","phPast":"hitmodadti","example":"","ep":"","ef":""},{"id":"cours_להשפיע","he":"להשפיע","ph":"lehashpía","fr":"Influencer","cat":"Cahier · 8 leçons","female":"משפיעה","male":"משפיע","past":"השפעתי","phFemale":"mashpía","phMale":"mashpía","phPast":"hishpati","example":"","ep":"","ef":""},{"id":"cours_להעריך","he":"להעריך","ph":"leha’arikh","fr":"Apprécier, estimer","cat":"Cahier · 8 leçons","female":"מעריכה","male":"מעריך","past":"הערכתי","phFemale":"ma’arikha","phMale":"ma’arikh","phPast":"he’erakhti","example":"","ep":"","ef":""},{"id":"cours_לעדכן","he":"לעדכן","ph":"leadkèn","fr":"Mettre à jour","cat":"Cahier · 8 leçons","female":"מעדכנת","male":"מעדכן","past":"עדכנתי","phFemale":"meadkénet","phMale":"meadkèn","phPast":"idkanti","example":"","ep":"","ef":""},{"id":"cours_להספיק","he":"להספיק","ph":"lehaspik","fr":"Avoir le temps de","cat":"Cahier · 8 leçons","female":"מספיקה","male":"מספיק","past":"הספקתי","phFemale":"maspika","phMale":"maspik","phPast":"hispakti","example":"","ep":"","ef":""},{"id":"cours_להתחשב","he":"להתחשב","ph":"lehitkhashèv","fr":"Tenir compte de","cat":"Cahier · 8 leçons","female":"מתחשבת","male":"מתחשב","past":"התחשבתי","phFemale":"mitkhashévet","phMale":"mitkhashèv","phPast":"hitkhashavti","example":"","ep":"","ef":""},{"id":"cours_להשוות","he":"להשוות","ph":"lehashvot","fr":"Comparer","cat":"Cahier · 8 leçons","female":"משווה","male":"משווה","past":"השוויתי","phFemale":"mashva","phMale":"mashvé","phPast":"hishvéti","example":"","ep":"","ef":""},{"id":"cours_להימנע","he":"להימנע","ph":"lehimana","fr":"Éviter (révision)","cat":"Cahier · 8 leçons","female":"נמנעת","male":"נמנע","past":"נמנעתי","phFemale":"nimnáat","phMale":"nimna","phPast":"nimnati","example":"","ep":"","ef":""},{"id":"cours_לתאם","he":"לתאם","ph":"letaèm","fr":"Coordonner","cat":"Cahier · 8 leçons","female":"מתאמת","male":"מתאם","past":"תיאמתי","phFemale":"metaémet","phMale":"metaèm","phPast":"tiamti","example":"","ep":"","ef":""},{"id":"cours_לדחות","he":"לדחות","ph":"lidkhot","fr":"Reporter","cat":"Cahier · 8 leçons","female":"דוחה","male":"דוחה","past":"דחיתי","phFemale":"dokha","phMale":"dokhé","phPast":"dakhiti","example":"","ep":"","ef":""},{"id":"cours_לאשר","he":"לאשר","ph":"leashèr","fr":"Confirmer","cat":"Cahier · 8 leçons","female":"מאשרת","male":"מאשר","past":"אישרתי","phFemale":"meashéret","phMale":"meashèr","phPast":"isharti","example":"","ep":"","ef":""},{"id":"cours_להגיש","he":"להגיש","ph":"lehaguish","fr":"Soumettre, servir","cat":"Cahier · 8 leçons","female":"מגישה","male":"מגיש","past":"הגשתי","phFemale":"maguisha","phMale":"maguish","phPast":"higashti","example":"","ep":"","ef":""},{"id":"cours_להתייעץ","he":"להתייעץ","ph":"lehityaèts","fr":"Demander conseil","cat":"Cahier · 8 leçons","female":"מתייעצת","male":"מתייעץ","past":"התייעצתי","phFemale":"mityaétset","phMale":"mityaèts","phPast":"hityaátsti","example":"","ep":"","ef":""},{"id":"cours_לחדש","he":"לחדש","ph":"lekhadèsh","fr":"Renouveler","cat":"Cahier · 8 leçons","female":"מחדשת","male":"מחדש","past":"חידשתי","phFemale":"mekhadéshet","phMale":"mekhadèsh","phPast":"khidashti","example":"","ep":"","ef":""},{"id":"cours_להיתקע","he":"להיתקע","ph":"lehitakèa","fr":"Rester coincé","cat":"Cahier · 8 leçons","female":"נתקעת","male":"נתקע","past":"נתקעתי","phFemale":"nitkáat","phMale":"nitka","phPast":"nitkati","example":"","ep":"","ef":""},{"id":"cours_להתפשר","he":"להתפשר","ph":"lehitpashèr","fr":"Faire un compromis","cat":"Cahier · 8 leçons","female":"מתפשרת","male":"מתפשר","past":"התפשרתי","phFemale":"mitpashéret","phMale":"mitpashèr","phPast":"hitpasharti","example":"","ep":"","ef":""},{"id":"cours_להסתמך","he":"להסתמך","ph":"lehistamèkh","fr":"Se baser sur","cat":"Cahier · 8 leçons","female":"מסתמכת","male":"מסתמך","past":"הסתמכתי","phFemale":"mistamékhet","phMale":"mistamèkh","phPast":"histamakhti","example":"","ep":"","ef":""},{"id":"cours_להדגיש","he":"להדגיש","ph":"lehadguish","fr":"Souligner","cat":"Cahier · 8 leçons","female":"מדגישה","male":"מדגיש","past":"הדגשתי","phFemale":"madguisha","phMale":"madguish","phPast":"hidgashti","example":"","ep":"","ef":""},{"id":"cours_להתלבט","he":"להתלבט","ph":"lehitlabèt","fr":"Hésiter entre options","cat":"Cahier · 8 leçons","female":"מתלבטת","male":"מתלבט","past":"התלבטתי","phFemale":"mitlabétet","phMale":"mitlabèt","phPast":"hitlabatti","example":"","ep":"","ef":""},{"id":"cours_להתרשם","he":"להתרשם","ph":"lehitrashèm","fr":"Être impressionné","cat":"Cahier · 8 leçons","female":"מתרשמת","male":"מתרשם","past":"התרשמתי","phFemale":"mitrashémet","phMale":"mitrashèm","phPast":"hitrashamti","example":"","ep":"","ef":""},{"id":"cours_להתגבר","he":"להתגבר","ph":"lehitgabèr","fr":"Surmonter","cat":"Cahier · 8 leçons","female":"מתגברת","male":"מתגבר","past":"התגברתי","phFemale":"mitgabéret","phMale":"mitgabèr","phPast":"hitgabarti","example":"","ep":"","ef":""},{"id":"cours_להתייחס","he":"להתייחס","ph":"lehityakhès","fr":"Prendre en compte","cat":"Cahier · 8 leçons","female":"מתייחסת","male":"מתייחס","past":"התייחסתי","phFemale":"mityakhéset","phMale":"mityakhès","phPast":"hityakhasti","example":"","ep":"","ef":""},{"id":"cours_להתקדם","he":"להתקדם","ph":"lehitkadèm","fr":"Progresser","cat":"Cahier · 8 leçons","female":"מתקדמת","male":"מתקדם","past":"התקדמתי","phFemale":"mitkadémet","phMale":"mitkadèm","phPast":"hitkadamti","example":"","ep":"","ef":""},{"id":"cours_להסתייג","he":"להסתייג","ph":"lehistayèg","fr":"Émettre des réserves","cat":"Cahier · 8 leçons","female":"מסתייגת","male":"מסתייג","past":"הסתייגתי","phFemale":"mistayéguet","phMale":"mistayèg","phPast":"histayagti","example":"","ep":"","ef":""},{"id":"cours_להיערך","he":"להיערך","ph":"lehiarèkh","fr":"Se préparer, organiser","cat":"Cahier · 8 leçons","female":"נערכת","male":"נערך","past":"נערכתי","phFemale":"neerékhet","phMale":"neerakh","phPast":"neerakhti","example":"","ep":"","ef":""},{"id":"cours_להסתיר","he":"להסתיר","ph":"lehastir","fr":"Cacher","cat":"Cahier · 8 leçons","female":"מסתירה","male":"מסתיר","past":"הסתרתי","phFemale":"mastira","phMale":"mastir","phPast":"histarti","example":"","ep":"","ef":""},{"id":"cours_להפקיד","he":"להפקיד","ph":"lehafkid","fr":"Déposer (argent)","cat":"Cahier · 8 leçons","female":"מפקידה","male":"מפקיד","past":"הפקדתי","phFemale":"mafkida","phMale":"mafkid","phPast":"hifkadti","example":"","ep":"","ef":""},{"id":"cours_להתנדב","he":"להתנדב","ph":"lehitnadèv","fr":"Être bénévole","cat":"Cahier · 8 leçons","female":"מתנדבת","male":"מתנדב","past":"התנדבתי","phFemale":"mitnadévet","phMale":"mitnadèv","phPast":"hitnadavti","example":"","ep":"","ef":""},{"id":"cours_להחמיא","he":"להחמיא","ph":"lehakhmia","fr":"Complimenter","cat":"Cahier · 8 leçons","female":"מחמיאה","male":"מחמיא","past":"החמאתי","phFemale":"makhmia","phMale":"makhmia","phPast":"hekhmati","example":"","ep":"","ef":""},{"id":"daily_לבקש","he":"לבקש","fr":"Demander","ph":"levakesh","cat":"Vie quotidienne","female":"מבקשת","male":"מבקש","example":"אני מבקשת עזרה","ef":"Je demande de l’aide"},{"id":"daily_לשאול","he":"לשאול","fr":"Poser une question","ph":"lishol","cat":"Vie quotidienne","female":"שואלת","male":"שואל","example":"אפשר לשאול שאלה?","ef":"Je peux poser une question ?"},{"id":"daily_לענות","he":"לענות","fr":"Répondre","ph":"laanot","cat":"Vie quotidienne","female":"עונה","male":"עונה","example":"אני עונה להודעה","ef":"Je réponds au message"},{"id":"daily_להסביר","he":"להסביר","fr":"Expliquer","ph":"lehasbir","cat":"Vie quotidienne","female":"מסבירה","male":"מסביר","example":"את יכולה להסביר שוב?","ef":"Tu peux expliquer encore ?"},{"id":"daily_להבין","he":"להבין","fr":"Comprendre","ph":"lehavin","cat":"Vie quotidienne","female":"מבינה","male":"מבין","example":"אני מבינה יותר טוב","ef":"Je comprends mieux"},{"id":"daily_לזכור","he":"לזכור","fr":"Se souvenir","ph":"lizkor","cat":"Vie quotidienne","female":"זוכרת","male":"זוכר","example":"אני לא זוכרת את המילה","ef":"Je ne me souviens pas du mot"},{"id":"daily_לשכוח","he":"לשכוח","fr":"Oublier","ph":"lishkoakh","cat":"Vie quotidienne","female":"שוכחת","male":"שוכח","example":"אני שוכחת מהר","ef":"J’oublie vite"},{"id":"daily_לנסות","he":"לנסות","fr":"Essayer","ph":"lenasot","cat":"Vie quotidienne","female":"מנסה","male":"מנסה","example":"אני מנסה לדבר בעברית","ef":"J’essaie de parler hébreu"},{"id":"daily_להמשיך","he":"להמשיך","fr":"Continuer","ph":"lehamshikh","cat":"Vie quotidienne","female":"ממשיכה","male":"ממשיך","example":"אני רוצה להמשיך ללמוד","ef":"Je veux continuer à apprendre"},{"id":"daily_להפסיק","he":"להפסיק","fr":"Arrêter","ph":"lehafsik","cat":"Vie quotidienne","female":"מפסיקה","male":"מפסיק","example":"אני מפסיקה לעבוד בשש","ef":"J’arrête de travailler à six heures"},{"id":"daily_לחפש","he":"לחפש","fr":"Chercher","ph":"lekhapes","cat":"Vie quotidienne","female":"מחפשת","male":"מחפש","example":"אני מחפשת את המפתחות","ef":"Je cherche les clés"},{"id":"daily_למצוא","he":"למצוא","fr":"Trouver","ph":"limtso","cat":"Vie quotidienne","female":"מוצאת","male":"מוצא","example":"אני לא מוצאת את הטלפון","ef":"Je ne trouve pas le téléphone"},{"id":"daily_לבחור","he":"לבחור","fr":"Choisir","ph":"livkhor","cat":"Vie quotidienne","female":"בוחרת","male":"בוחר","example":"אני בוחרת את השעה","ef":"Je choisis l’heure"},{"id":"daily_להחליט","he":"להחליט","fr":"Décider","ph":"lehakhlit","cat":"Vie quotidienne","female":"מחליטה","male":"מחליט","example":"אני צריכה להחליט היום","ef":"Je dois décider aujourd’hui"},{"id":"daily_לבדוק","he":"לבדוק","fr":"Vérifier","ph":"livdok","cat":"Vie quotidienne","female":"בודקת","male":"בודק","example":"אני בודקת את הפרטים","ef":"Je vérifie les détails"},{"id":"daily_לחכות","he":"לחכות","fr":"Attendre","ph":"lekhakot","cat":"Vie quotidienne","female":"מחכה","male":"מחכה","example":"אני מחכה לאוטובוס","ef":"J’attends le bus"},{"id":"daily_להגיע","he":"להגיע","fr":"Arriver","ph":"lehagia","cat":"Vie quotidienne","female":"מגיעה","male":"מגיע","example":"אני מגיעה בעוד עשר דקות","ef":"J’arrive dans dix minutes"},{"id":"daily_לצאת","he":"לצאת","fr":"Sortir","ph":"latset","cat":"Vie quotidienne","female":"יוצאת","male":"יוצא","example":"אני יוצאת מהבית","ef":"Je sors de la maison"},{"id":"daily_לחזור","he":"לחזור","fr":"Revenir / rentrer","ph":"lakhzor","cat":"Vie quotidienne","female":"חוזרת","male":"חוזר","example":"אני חוזרת הביתה","ef":"Je rentre à la maison"},{"id":"daily_להישאר","he":"להישאר","fr":"Rester","ph":"lehishaer","cat":"Vie quotidienne","female":"נשארת","male":"נשאר","example":"אני נשארת כאן","ef":"Je reste ici"},{"id":"daily_להביא","he":"להביא","fr":"Apporter","ph":"lehavi","cat":"Vie quotidienne","female":"מביאה","male":"מביא","example":"אני מביאה את המסמכים","ef":"J’apporte les documents"},{"id":"daily_לקחת","he":"לקחת","fr":"Prendre","ph":"lakakhat","cat":"Vie quotidienne","female":"לוקחת","male":"לוקח","example":"אני לוקחת את התיק","ef":"Je prends le sac"},{"id":"daily_לתת","he":"לתת","fr":"Donner","ph":"latet","cat":"Vie quotidienne","female":"נותנת","male":"נותן","example":"אני נותנת לך תשובה","ef":"Je te donne une réponse"},{"id":"daily_לשלוח","he":"לשלוח","fr":"Envoyer","ph":"lishloakh","cat":"Vie quotidienne","female":"שולחת","male":"שולח","example":"אני שולחת לך הודעה","ef":"Je t’envoie un message"},{"id":"daily_לקבל","he":"לקבל","fr":"Recevoir","ph":"lekabel","cat":"Vie quotidienne","female":"מקבלת","male":"מקבל","example":"אני מקבלת הודעה","ef":"Je reçois un message"},{"id":"daily_לשלם","he":"לשלם","fr":"Payer","ph":"leshalem","cat":"Banque","female":"משלמת","male":"משלם","example":"אני משלמת בכרטיס","ef":"Je paie par carte"},{"id":"daily_להעביר","he":"להעביר","fr":"Transférer","ph":"lehaavir","cat":"Banque","female":"מעבירה","male":"מעביר","example":"אני מעבירה כסף","ef":"Je transfère de l’argent"},{"id":"daily_למשוך","he":"למשוך","fr":"Retirer (argent)","ph":"limshokh","cat":"Banque","female":"מושכת","male":"מושך","example":"אני רוצה למשוך כסף","ef":"Je veux retirer de l’argent"},{"id":"daily_להחליף","he":"להחליף","fr":"Changer / échanger","ph":"lehakhlif","cat":"Banque","female":"מחליפה","male":"מחליף","example":"אני רוצה להחליף כסף","ef":"Je veux changer de l’argent"},{"id":"daily_לחסוך","he":"לחסוך","fr":"Économiser","ph":"lakhsokh","cat":"Banque","female":"חוסכת","male":"חוסך","example":"אני חוסכת כסף","ef":"J’économise de l’argent"},{"id":"daily_לטעום","he":"לטעום","fr":"Goûter","ph":"litom","cat":"Restaurant","female":"טועמת","male":"טועם","example":"אפשר לטעום?","ef":"Je peux goûter ?"},{"id":"daily_להוסיף","he":"להוסיף","fr":"Ajouter","ph":"lehosif","cat":"Restaurant","female":"מוסיפה","male":"מוסיף","example":"אפשר להוסיף מים?","ef":"On peut ajouter de l’eau ?"},{"id":"daily_להוריד","he":"להוריד","fr":"Enlever / retirer","ph":"lehorid","cat":"Restaurant","female":"מורידה","male":"מוריד","example":"אפשר להוריד את הבצל?","ef":"On peut enlever l’oignon ?"},{"id":"daily_להרגיש","he":"להרגיש","fr":"Se sentir","ph":"lehargish","cat":"Médecin","female":"מרגישה","male":"מרגיש","example":"אני לא מרגישה טוב","ef":"Je ne me sens pas bien"},{"id":"daily_לכאוב","he":"לכאוב","fr":"Faire mal","ph":"likhov","cat":"Médecin","female":"כואבת","male":"כואב","example":"כואב לי הראש","ef":"J’ai mal à la tête"},{"id":"daily_לנשום","he":"לנשום","fr":"Respirer","ph":"linshom","cat":"Médecin","female":"נושמת","male":"נושם","example":"קשה לי לנשום","ef":"J’ai du mal à respirer"},{"id":"daily_להשתעל","he":"להשתעל","fr":"Tousser","ph":"lehishtael","cat":"Médecin","female":"משתעלת","male":"משתעל","example":"אני משתעלת בלילה","ef":"Je tousse la nuit"},{"id":"daily_להיבדק","he":"להיבדק","fr":"Se faire examiner","ph":"lehibadek","cat":"Médecin","female":"נבדקת","male":"נבדק","example":"אני רוצה להיבדק","ef":"Je veux me faire examiner"},{"id":"daily_לקבוע","he":"לקבוע","fr":"Fixer (un rendez-vous)","ph":"likboa","cat":"Médecin","female":"קובעת","male":"קובע","example":"אני רוצה לקבוע תור","ef":"Je veux prendre rendez-vous"},{"id":"daily_ללמוד","he":"ללמוד","fr":"Étudier / apprendre","ph":"lilmod","cat":"École","female":"לומדת","male":"לומד","example":"הילד שלי לומד עברית","ef":"Mon fils apprend l’hébreu"},{"id":"daily_להשתפר","he":"להשתפר","fr":"S’améliorer","ph":"lehishtaper","cat":"École","female":"משתפרת","male":"משתפר","example":"הקריאה שלו משתפרת","ef":"Sa lecture s’améliore"},{"id":"daily_להשתתף","he":"להשתתף","fr":"Participer","ph":"lehishtatef","cat":"École","female":"משתתפת","male":"משתתף","example":"היא משתתפת בשיעור","ef":"Elle participe en classe"},{"id":"daily_להקשיב","he":"להקשיב","fr":"Écouter attentivement","ph":"lehakshiv","cat":"École","female":"מקשיבה","male":"מקשיב","example":"הוא מקשיב למורה","ef":"Il écoute la maîtresse"},{"id":"daily_לקרוא","he":"לקרוא","fr":"Lire","ph":"likro","cat":"École","female":"קוראת","male":"קורא","example":"הוא קורא כל יום","ef":"Il lit tous les jours"},{"id":"daily_לכתוב","he":"לכתוב","fr":"Écrire","ph":"likhtov","cat":"École","female":"כותבת","male":"כותב","example":"אני כותבת הודעה למורה","ef":"J’écris un message à la maîtresse"},{"id":"daily_לעזור","he":"לעזור","fr":"Aider","ph":"laazor","cat":"École","female":"עוזרת","male":"עוזר","example":"אני רוצה לעזור לו","ef":"Je veux l’aider"},{"id":"daily_להסכים","he":"להסכים","fr":"Être d’accord","ph":"lehaskim","cat":"Vie quotidienne","female":"מסכימה","male":"מסכים","example":"אני מסכימה איתך","ef":"Je suis d’accord avec toi"},{"id":"daily_לסרב","he":"לסרב","fr":"Refuser","ph":"lesarev","cat":"Vie quotidienne","female":"מסרבת","male":"מסרב","example":"אני מסרבת להצעה","ef":"Je refuse la proposition"},{"id":"daily_להתאמן","he":"להתאמן","fr":"S’entraîner","ph":"lehitamen","cat":"Vie quotidienne","female":"מתאמנת","male":"מתאמן","example":"אני מתאמנת כל יום","ef":"Je m’entraîne chaque jour"},{"id":"daily_להתרגל","he":"להתרגל","fr":"S’habituer","ph":"lehitragel","cat":"Vie quotidienne","female":"מתרגלת","male":"מתרגל","example":"אני מתרגלת לחיים בישראל","ef":"Je m’habitue à la vie en Israël"},{"id":"daily_להסתדר","he":"להסתדר","fr":"Se débrouiller","ph":"lehistader","cat":"Vie quotidienne","female":"מסתדרת","male":"מסתדר","example":"אני מסתדרת יותר טוב","ef":"Je me débrouille mieux"},{"id":"daily_להתלבש","he":"להתלבש","fr":"S’habiller","ph":"lehitlabesh","cat":"Vie quotidienne","female":"מתלבשת","male":"מתלבש","example":"אני מתלבשת מהר","ef":"Je m’habille vite"},{"id":"daily_להתכונן","he":"להתכונן","fr":"Se préparer","ph":"lehitkonen","cat":"École","female":"מתכוננת","male":"מתכונן","example":"הוא מתכונן למבחן","ef":"Il se prépare pour l’examen"},{"id":"daily_1","he":"פניתך","ph":"pniyatekh","fr":"ta demande / ton message","cat":"Banque","isDaily":true,"heNikud":"פְּנִיָּתֵךְ"},{"id":"daily_2","he":"צות","ph":"tsévet","fr":"équipe","cat":"Banque","isDaily":true,"heNikud":"צֶוֶת"},{"id":"daily_3","he":"מצות","ph":"mi-tsévet","fr":"de l’équipe","cat":"Banque","isDaily":true,"heNikud":"מִצֶּוֶת"},{"id":"daily_4","he":"יצור קשר","ph":"yitsor kécher","fr":"prendra contact","cat":"Banque","isDaily":true,"heNikud":"יִצּוֹר קֶשֶׁר"},{"id":"daily_5","he":"סניף","ph":"snif","fr":"agence bancaire","cat":"Banque","isDaily":true,"heNikud":"סְנִיף"},{"id":"daily_6","he":"בנקאי","ph":"bankai","fr":"banquier","cat":"Banque","isDaily":true,"heNikud":"בַּנְקָאִי"},{"id":"daily_7","he":"חשבון","ph":"kheshbon","fr":"compte bancaire","cat":"Banque","isDaily":true,"heNikud":"חֶשְׁבּוֹן"},{"id":"daily_8","he":"יתרה","ph":"yetéra","fr":"solde","cat":"Banque","isDaily":true,"heNikud":"יְתֵרָה"},{"id":"daily_9","he":"העברה","ph":"haavara","fr":"virement","cat":"Banque","isDaily":true,"heNikud":"הַעֲבָרָה"},{"id":"daily_10","he":"תשלום","ph":"tashloum","fr":"paiement","cat":"Banque","isDaily":true,"heNikud":"תַּשְׁלוּם"},{"id":"daily_11","he":"הפקדה","ph":"hafkada","fr":"dépôt bancaire","cat":"Banque","isDaily":true,"heNikud":"הַפְקָדָה"},{"id":"daily_12","he":"משיכה","ph":"meshikha","fr":"retrait","cat":"Banque","isDaily":true,"heNikud":"מְשִׁיכָה"},{"id":"daily_13","he":"בקשה","ph":"bakasha","fr":"demande","cat":"Banque","isDaily":true,"heNikud":"בַּקָּשָׁה"},{"id":"daily_14","he":"תור","ph":"tor","fr":"rendez-vous / tour","cat":"Démarches","isDaily":true,"heNikud":"תּוֹר"},{"id":"daily_15","he":"תעודת זהות","ph":"teoudat zehout","fr":"carte d’identité","cat":"Démarches","isDaily":true,"heNikud":"תְּעוּדַת זֶהוּת"},{"id":"daily_16","he":"כתובת","ph":"ktovet","fr":"adresse","cat":"Démarches","isDaily":true,"heNikud":"כְּתוֹבֶת"},{"id":"daily_17","he":"חתימה","ph":"khatima","fr":"signature","cat":"Démarches","isDaily":true,"heNikud":"חֲתִימָה"},{"id":"daily_18","he":"הודעה","ph":"hoda'a","fr":"message / notification","cat":"Démarches","isDaily":true,"heNikud":"הוֹדָעָה"},{"id":"daily_19","he":"תשובה","ph":"tshouva","fr":"réponse","cat":"Démarches","isDaily":true,"heNikud":"תְּשׁוּבָה"},{"id":"daily_20","he":"שאלה","ph":"sheela","fr":"question","cat":"Démarches","isDaily":true,"heNikud":"שְׁאֵלָה"},{"id":"daily_21","he":"סיבה","ph":"siba","fr":"raison","cat":"Quotidien","isDaily":true,"heNikud":"סִיבָּה"},{"id":"daily_22","he":"החלטה","ph":"hakhlata","fr":"décision","cat":"Quotidien","isDaily":true,"heNikud":"הַחְלָטָה"},{"id":"daily_23","he":"אפשרות","ph":"efsharout","fr":"possibilité","cat":"Quotidien","isDaily":true,"heNikud":"אֶפְשָׁרוּת"},{"id":"daily_24","he":"בחירה","ph":"bekhira","fr":"choix","cat":"Quotidien","isDaily":true,"heNikud":"בְּחִירָה"},{"id":"daily_25","he":"הזדמנות","ph":"hizdamnout","fr":"occasion / opportunité","cat":"Quotidien","isDaily":true,"heNikud":"הִזְדַּמְּנוּת"},{"id":"daily_26","he":"פתרון","ph":"pitron","fr":"solution","cat":"Quotidien","isDaily":true,"heNikud":"פִּתְרוֹן"},{"id":"daily_27","he":"בעיה","ph":"beaya","fr":"problème","cat":"Quotidien","isDaily":true,"heNikud":"בְּעָיָה"},{"id":"daily_28","he":"הבדל","ph":"hevdel","fr":"différence","cat":"Quotidien","isDaily":true,"heNikud":"הֶבְדֵּל"},{"id":"daily_29","he":"דגמה","ph":"dougma","fr":"exemple","cat":"Quotidien","isDaily":true,"heNikud":"דֻּגְמָה"},{"id":"daily_30","he":"בטחון","ph":"bitakhon","fr":"confiance / sécurité","cat":"Quotidien","isDaily":true,"heNikud":"בִּטָּחוֹן"},{"id":"daily_31","he":"בדיוק","ph":"bediyouk","fr":"exactement","cat":"Expressions","isDaily":true,"heNikud":"בְּדִיּוּק"},{"id":"daily_32","he":"בערך","ph":"beerekh","fr":"environ","cat":"Expressions","isDaily":true,"heNikud":"בְּעֶרֶךְ"},{"id":"daily_33","he":"בגלל","ph":"biglal","fr":"à cause de","cat":"Expressions","isDaily":true,"heNikud":"בִּגְלַל"},{"id":"daily_34","he":"בזכות","ph":"bizkhout","fr":"grâce à","cat":"Expressions","isDaily":true,"heNikud":"בִּזְכוּת"},{"id":"daily_35","he":"חוץ מ","ph":"khouts mi","fr":"à part / sauf","cat":"Expressions","isDaily":true,"heNikud":"חוּץ מִ־"},{"id":"daily_36","he":"למשל","ph":"lemashal","fr":"par exemple","cat":"Expressions","isDaily":true,"heNikud":"לְמָשָׁל"},{"id":"daily_37","he":"בינתים","ph":"beintayim","fr":"en attendant","cat":"Expressions","isDaily":true,"heNikud":"בֵּינְתַיִם"},{"id":"daily_38","he":"עדין","ph":"adayin","fr":"encore / toujours","cat":"Expressions","isDaily":true,"heNikud":"עֲדַיִן"},{"id":"daily_39","he":"כבר","ph":"kvar","fr":"déjà","cat":"Expressions","isDaily":true,"heNikud":"כְּבָר"},{"id":"daily_40","he":"פתאום","ph":"pitom","fr":"soudain","cat":"Expressions","isDaily":true,"heNikud":"פִּתְאוֹם"},{"id":"daily_41","he":"בדרך כלל","ph":"bederekh klal","fr":"en général","cat":"Expressions","isDaily":true,"heNikud":"בְּדֶרֶךְ כְּלָל"},{"id":"daily_42","he":"במקרה","ph":"bemikré","fr":"par hasard","cat":"Expressions","isDaily":true,"heNikud":"בְּמִקְרֶה"},{"id":"daily_43","he":"כנראה","ph":"kaniré","fr":"apparemment / probablement","cat":"Expressions","isDaily":true,"heNikud":"כַּנִּרְאֶה"},{"id":"daily_44","he":"באמת","ph":"beemet","fr":"vraiment","cat":"Expressions","isDaily":true,"heNikud":"בֶּאֱמֶת"},{"id":"daily_45","he":"אפלו","ph":"afilou","fr":"même / y compris","cat":"Expressions","isDaily":true,"heNikud":"אֲפִלּוּ"},{"id":"daily_46","he":"משב","ph":"mashav","fr":"retour / feedback","cat":"Travail","isDaily":true,"heNikud":"מַשָּׁב"},{"id":"daily_47","he":"לקוחה","ph":"lekoukha","fr":"cliente","cat":"Travail","isDaily":true,"heNikud":"לְקוּחָה"},{"id":"daily_48","he":"טפול","ph":"tipoul","fr":"soin / traitement","cat":"Travail","isDaily":true,"heNikud":"טִפּוּל"},{"id":"daily_49","he":"מחיר","ph":"mekhir","fr":"prix","cat":"Travail","isDaily":true,"heNikud":"מְחִיר"},{"id":"daily_50","he":"הנחה","ph":"hanakha","fr":"réduction","cat":"Travail","isDaily":true,"heNikud":"הֲנָחָה"},{"id":"daily_51","he":"קבלה","ph":"kabala","fr":"reçu / réception","cat":"Travail","isDaily":true,"heNikud":"קַבָּלָה"},{"id":"daily_52","he":"תלמידה","ph":"talmida","fr":"élève (fille)","cat":"École","isDaily":true,"heNikud":"תַּלְמִידָה"},{"id":"daily_53","he":"מורה","ph":"mora","fr":"enseignante","cat":"École","isDaily":true,"heNikud":"מוֹרָה"},{"id":"daily_54","he":"שיעור","ph":"shiour","fr":"cours / leçon","cat":"École","isDaily":true,"heNikud":"שִׁיעוּר"},{"id":"daily_55","he":"מבחן","ph":"mivkhan","fr":"examen / contrôle","cat":"École","isDaily":true,"heNikud":"מִבְחָן"},{"id":"daily_56","he":"שיעורי בית","ph":"shiouré bayit","fr":"devoirs","cat":"École","isDaily":true,"heNikud":"שִׁיעוּרֵי בַּיִת"},{"id":"daily_57","he":"אספת הורים","ph":"asefat horim","fr":"réunion de parents","cat":"École","isDaily":true,"heNikud":"אֲסֵפַת הוֹרִים"},{"id":"daily_58","he":"הפסקה","ph":"hafsaka","fr":"récréation / pause","cat":"École","isDaily":true,"heNikud":"הַפְסָקָה"},{"id":"daily_59","he":"מזכירות","ph":"mazkirout","fr":"secrétariat","cat":"École","isDaily":true,"heNikud":"מַזְכִּירוּת"},{"id":"daily_60","he":"תקופה","ph":"tkoufa","fr":"période","cat":"Quotidien","isDaily":true,"heNikud":"תְּקוּפָה"},{"id":"daily_61","he":"שיכות","ph":"shayakhout","fr":"appartenance","cat":"Quotidien","isDaily":true,"heNikud":"שַׁיָּכוּת"},{"id":"lesson_lehitnatsel","he":"להתנצל","heNikud":"לְהִתְנַצֵּל","ph":"lehitnatsel","fr":"s’excuser","cat":"Verbes · quotidien","example":"אני רוצה להתנצל","ep":"Ani rotsa lehitnatsel","ef":"Je veux m’excuser."},{"id":"lesson_lehitkaven","he":"להתכוון","heNikud":"לְהִתְכַּוֵּן","ph":"lehitkaven","fr":"avoir l’intention de, vouloir dire","cat":"Verbes · quotidien","example":"למה את מתכוונת?","ep":"Lama at mitkavenet?","ef":"Que veux-tu dire ?"},{"id":"lesson_leVade","he":"לוודא","heNikud":"לְוַדֵּא","ph":"levadé","fr":"s’assurer, vérifier","cat":"Verbes · quotidien","example":"אני רוצה לוודא שהכול בסדר","ep":"Ani rotsa levadé shehakol beseder","ef":"Je veux vérifier que tout va bien."},{"id":"lesson_lenatsel","he":"לנצל","heNikud":"לְנַצֵּל","ph":"lenatsel","fr":"profiter de, exploiter","cat":"Verbes · quotidien","example":"לנצל את הזמן","ep":"Lenatsel et hazman","ef":"Profiter du temps."}];
 WORDS.push(...[{"id": "vater19", "he": "לְוַתֵּר", "ph": "levater", "fr": "renoncer", "cat": "Ma vraie vie", "memo": "וִיתּוּר (vitour) = renoncement."}, {"id": "bikur19", "he": "בִּיקּוּר", "ph": "bikour", "fr": "visite", "cat": "Ma vraie vie", "memo": "לְבַקֵּר (levaker) = visiter."}, {"id": "horg19", "he": "לַחֲרוֹג", "ph": "laharog", "fr": "dépasser une limite", "cat": "Ma vraie vie", "memo": "חֲרִיגָה (hariga) = dépassement."}, {"id": "taktsiv19", "he": "תַּקְצִיב", "ph": "taktsiv", "fr": "budget", "cat": "Ma vraie vie", "memo": "תַּקְצִיב מִשְׁפַּחְתִּי = budget familial."}, {"id": "letsaari19", "he": "לְצַעֲרִי", "ph": "letsaari", "fr": "malheureusement / à mon regret", "cat": "Ma vraie vie", "memo": "צַעַר (tsaar) = peine ; לְצַעֲרִי = à mon regret."}, {"id": "letsaareinu19", "he": "לְצַעֲרֵנוּ", "ph": "letsaareinou", "fr": "malheureusement / à notre regret", "cat": "Ma vraie vie", "memo": "צַעַר = peine ; ־נוּ = notre."}, {"id": "tsaar19", "he": "צַעַר", "ph": "tsaar", "fr": "peine / chagrin", "cat": "Ma vraie vie", "memo": "Même famille : לְצַעֲרִי et לְהִצְטַעֵר."}, {"id": "hitstaer19", "he": "לְהִצְטַעֵר", "ph": "lehitstaer", "fr": "regretter / être désolé", "cat": "Ma vraie vie", "memo": "מִצְטַעֶרֶת = je suis désolée (féminin)."}, {"id": "mitstaeret19", "he": "אֲנִי מִצְטַעֶרֶת", "ph": "ani mitstaeret", "fr": "je suis désolée (féminin)", "cat": "Ma vraie vie", "memo": "לְהִצְטַעֵר = être désolé(e)."}, {"id": "nevater19", "he": "נְוַתֵּר עַל הַבִּיקּוּר", "ph": "nevater al habikour", "fr": "nous renoncerons à la visite", "cat": "Ma vraie vie", "memo": "לְוַתֵּר עַל = renoncer à ; בִּיקּוּר = visite."}, {"id": "horeg19", "he": "חוֹרֵג מֵהַתַּקְצִיב שֶׁלָּנוּ", "ph": "horeg mehataktsiv shelanu", "fr": "dépasse notre budget", "cat": "Ma vraie vie", "memo": "לַחֲרוֹג = dépasser ; תַּקְצִיב = budget."}]);
 const SITUATIONS=[{name:'À la banque',cat:'Banque',intro:'Virement, paiement, retrait, documents',he:'אני רוצה להעביר כסף לחשבון אחר.',fr:'Je veux transférer de l’argent vers un autre compte.',ph:'Ani rotsa lehaavir kesef lekheshbon akher.'},{name:'Au restaurant',cat:'Restaurant',intro:'Commander et demander un changement',he:'אני רוצה להזמין, אבל בלי בצל בבקשה.',fr:'Je voudrais commander, mais sans oignon s’il vous plaît.',ph:'Ani rotsa lehazmin, aval bli batsal bevakasha.'},{name:'Chez le médecin',cat:'Médecin',intro:'Symptômes et rendez-vous',he:'אני לא מרגישה טוב. אני רוצה לקבוע תור.',fr:'Je ne me sens pas bien. Je voudrais prendre rendez-vous.',ph:'Ani lo margisha tov. Ani rotsa likboa tor.'},{name:'Réunion parents-profs',cat:'École',intro:'Progrès et difficultés à l’école',he:'הוא משתפר בקריאה, אבל עדיין צריך עזרה.',fr:'Il progresse en lecture, mais il a encore besoin d’aide.',ph:'Hou mishtaper bakria, aval adayin tsarikh ezra.'},{name:'À la mairie',cat:'Démarches',intro:'Formulaires, attestations et signatures',he:'אני צריכה למלא טופס ולחתום כאן.',fr:'Je dois remplir un formulaire et signer ici.',ph:'Ani tsrikha lemale tofess velakhtom kan.'}];
@@ -217,7 +217,7 @@ const oldCelineRender=render;render=function(){if(tab==='adventure')el.innerHTML
 document.addEventListener('click',e=>{let b=e.target.closest('[data-adv-level],[data-adv-map],[data-adv-retry],[data-adv-next],[data-adv-choice],[data-adv-check],[data-adv-pair],[data-adv-flip]');if(!b)return;
  if(b.dataset.advLevel){advNew(Number(b.dataset.advLevel));return}if(b.dataset.advMap){clearInterval(advClock);advRun=null;advFeedback=null;render();return}if(b.dataset.advRetry){advNew(advRun.level);return}if(b.dataset.advNext){if(['memory','pairs'].includes(advRun?.kind)){advFinish()}else advNext();return}
  if(b.dataset.advChoice!==undefined){if(!advRun||advFeedback)return;const q=advQuestion(),idx=Number(b.dataset.advChoice);if(!q||!Number.isInteger(idx)||idx<0||idx>=q.options.length)return;advAnswer(q.options[idx]===q.answer,q.answer);return}
- if(b.dataset.advCheck){if(!advRun||advFeedback)return;const raw=document.getElementById('adv-answer')?.value.trim();if(!raw)return;const q=advQuestion(),ok=advPlain(raw)===advPlain(q.w.he);advAnswer(ok,q.w.he);return}
+ if(b.dataset.advCheck){if(!advRun||advFeedback)return;const raw=document.getElementById('adv-answer')?.value.trim();if(!raw)return;const q=advQuestion(),ok=advPlain(raw)===advPlain(q.w.he);if(ok)window.unlockWrittenVerb?.(q.w);advAnswer(ok,q.w.he);return}
  if(b.dataset.advFlip){if(!advRun||advRun.kind!=='memory'||advFeedback)return;
  const m=advRun.memory,key=b.dataset.advFlip,card=m.cards.find(x=>x.key===key);
  if(!card||m.matched.includes(card.id))return;
@@ -445,6 +445,7 @@ function learningpage(){
  const hard=WORDS.filter(x=>normalize(x).status==='hard').sort((a,b)=>normalize(b).bad-normalize(a).bad);
  return `<div class="cel-hero"><div class="cel-kicker">TON ENTRAÎNEMENT INTELLIGENT</div><h2>Je connais ou je ne connais pas ?</h2><p>Essaie de retrouver le sens avant d'afficher la réponse. Les verbes difficiles reviennent jusqu'à leur maîtrise.</p></div>
  ${gauge()}
+ <div class="card"><button class="btn" data-new-verbs-written>Nouveaux verbes · exercice écrit</button><p class="muted">Une bonne réponse écrite débloque le verbe à l’oral.</p></div>
  <div class="cel-study-card"><div class="cel-section" style="margin:2px 0 8px">Ma séance de vocabulaire</div><div class="study-filters">${tabs.map(x=>`<button class="study-filter ${mode===x[0]?'active':''}" data-study-mode="${x[0]}">${x[1]}</button>`).join('')}</div>
  ${w?`<div class="study-counter">${direction==='he'?'Hébreu → Français':'Français → Hébreu'} · ${safe(w.cat||'Vocabulaire')}</div>
  <div class="study-display"><div class="cel-kicker">À toi de retrouver le sens</div><div class="${direction==='he'?'study-he':'study-fr'}">${safe(direction==='he'?w.he:w.fr)}</div>
@@ -636,7 +637,7 @@ function familyView18(){if(!game18)return drawFamilyMap18();const g=game18,w=g.w
  return heads+`<div class="card"><div class="eyebrow">${S(title)} · Question ${g.index+1}/${g.items.length}</div><div class="v18-progressbar"><span style="width:${Math.round(g.index/g.items.length*100)}%"></span></div><h2 class="v18-he" ${/[֐-׿]/.test(q.text)?'dir="rtl"':''}>${S(q.text)}</h2>${q.mode==='spell'?`<input class="v18-input" dir="rtl" lang="he" id="v18-spell-input" placeholder="Écris ici" ${g.answer!==null?'disabled':''}><button class="btn" data-v18-family-spell="1" ${g.answer!==null?'disabled':''}>Vérifier</button>`:`<div class="v18-options">${(g.options??(g.options=q.options)).map((x,i)=>`<button class="choice" data-v18-family-pick="${i}" ${g.answer!==null?'disabled':''}>${S(x)}</button>`).join('')}</div>`}${g.answer!==null?`<div class="feedback ${g.answer.good?'':'bad'}"><b>${g.answer.good?'✅ Bravo !':'❌ À revoir'}</b><p>Réponse : <b dir="auto">${S(q.correct)}</b></p>${!g.answer.good?`<p>${S(q.translated||q.word?.fr||'')}</p><small>💡 ${S(q.memo||'Écoute et répète ce mot dans une phrase simple.')}</small>`:''}</div><button class="btn" data-v18-family-next="1">${g.index===g.items.length-1?'Mon résultat':'Suivant →'}</button>`:''}<button class="btn secondary" data-v18-family-map="1">← Revenir à la carte</button></div>`;
 }
 function familyAnswer18(value){const g=game18;if(!g||g.answer!==null)return;const q=g.current;const stripped=s=>String(s??'').normalize('NFD').replace(/[֑-ׇ]/g,'').trim().toLowerCase();const good=stripped(value)===stripped(q.correct);
- g.answer={good};if(good)g.score++;let memo=q.mode==='prep'?q.memo:(typeof window.CelineMemo18==='function'?window.CelineMemo18(q.word?.he):'Révise le sens puis réessaie.');g.history.push({he:q.word?.he||q.text.replace('___',q.correct),fr:q.word?.fr||q.translated,good,memo});
+ g.answer={good};if(good){g.score++;if(q.mode==='spell')window.unlockWrittenVerb?.(q.word)}let memo=q.mode==='prep'?q.memo:(typeof window.CelineMemo18==='function'?window.CelineMemo18(q.word?.he):'Révise le sens puis réessaie.');g.history.push({he:q.word?.he||q.text.replace('___',q.correct),fr:q.word?.fr||q.translated,good,memo});
  if(q.word)window.CelineReview16?.track(q.word,good);render();}
 function familyNext18(){const g=game18;if(!g||g.answer===null)return;g.index++;g.current=null;g.options=null;g.answer=null;if(g.index>=g.items.length){g.done=true;if(g.score/g.items.length>=.6){db18.family.unlocked=Math.max(db18.family.unlocked,g.level+1);db18.family.stars[g.level]=Math.max(db18.family.stars[g.level]||0,g.score===g.items.length?3:g.score>=8?2:1);persist18()}}render()}
 // V17 memos are still kept intact; provide access to the existing known memo map.
@@ -747,6 +748,8 @@ render();
 const html=`<button id="audio-launch" aria-label="Ouvrir les jeux à l’oral">🎧 Jeux à l’oral</button><section id="audio-panel" hidden aria-label="Jeux à l’oral"><div class="audio-shell"><div class="audio-head"><h2>🎧 Mon hébreu à l’oral</h2><button class="audio-close" id="audio-close" aria-label="Fermer">✕</button></div><div class="audio-grid" style="margin-bottom:14px"><button id="oral-listen-tab" class="active">🎧 J’écoute</button><button id="oral-practice-tab">🎙️ Je réponds</button></div>
 <div class="audio-card" id="oral-practice" hidden>
 <div class="audio-grid"><button id="oral-verbs">Verbes</button><button id="oral-phrases">Phrases</button></div>
+<div class="audio-setting"><label for="oral-series">Série</label><select id="oral-series"><option value="old">Anciens verbes</option><option value="new">Nouveaux validés à l’écrit</option></select></div>
+<div class="audio-setting"><label for="oral-think">Temps pour chercher</label><select id="oral-think"><option value="5">5 secondes</option><option value="10" selected>10 secondes</option><option value="15">15 secondes</option></select></div>
 <div id="oral-question" hidden>
 <p id="oral-instruction" class="audio-caption"></p><span id="oral-score" class="audio-ph"></span>
 <div id="oral-prompt" class="audio-big"></div><p id="oral-context" class="audio-big" lang="he" dir="rtl"></p>
@@ -755,10 +758,10 @@ const html=`<button id="audio-launch" aria-label="Ouvrir les jeux à l’oral">�
 <button id="oral-validate" class="audio-secondary">Valider</button></form></div>
 <p id="oral-feedback" class="audio-status" aria-live="polite"></p>
 <div id="oral-correction" class="audio-subtle" hidden><div id="oral-expected" class="audio-big" dir="rtl" lang="he"></div><div id="oral-phonetic" class="audio-ph"></div></div>
-<button id="oral-next" class="audio-primary" hidden>Question suivante</button><button id="oral-stop" class="audio-secondary" hidden>Terminer la séance</button></div><div class="audio-card" id="audio-setup"><strong>Qu’est-ce que tu veux écouter ?</strong><p class="audio-caption">L’audio s’enchaîne tout seul, avec des pauses pour répéter.</p><div class="audio-grid" id="audio-modes"><button class="active" data-mode="lesson">Verbes puis phrases</button><button data-mode="listen-verbs">Verbes seuls</button><button data-mode="listen-phrases">Phrases seules</button><button data-mode="mixed">Révision des anciennes séries</button></div><div class="audio-setting"><label for="audio-duration">Durée</label><select id="audio-duration"><option value="10">10 minutes</option><option value="20" selected>20 minutes</option><option value="30">30 minutes</option></select></div><div class="audio-setting"><label for="audio-wait">Pause pour répéter</label><select id="audio-wait"><option value="5">5 secondes</option><option value="8" selected>8 secondes</option><option value="12">12 secondes</option></select></div><div class="audio-setting"><label for="audio-speed">Vitesse de la voix</label><select id="audio-speed"><option value="0.76">Lente</option><option value="0.88" selected>Normale douce</option><option value="1">Naturelle</option></select></div><button id="audio-start" class="audio-primary">▶ Commencer ma séance</button><p class="audio-caption">La voix utilise le moteur vocal disponible sur ton iPhone. Laisse Safari ouvert et le téléphone déverrouillé pendant la lecture : la voix peut s'arrêter si l'écran s'éteint.</p></div><div class="audio-card" id="audio-playback" hidden><div style="display:flex;justify-content:space-between;gap:6px;align-items:center"><span id="audio-counter" class="audio-pill">Question 1</span><span id="audio-clock" class="audio-caption">20:00</span></div><div class="audio-progress"><div id="audio-bar"></div></div><div class="audio-visual" style="margin-top:15px"><div id="audio-phase" class="audio-caption">Préparation…</div><div class="audio-big" id="audio-question" lang="he" dir="auto">🎧</div><div id="audio-answer" class="audio-subtle" hidden><strong>Réponse</strong><div id="audio-translation" style="font-size:20px;margin-top:7px"></div><div id="audio-memo" class="audio-ph"></div></div></div><p id="audio-status" class="audio-status" aria-live="polite"></p><div class="audio-control-row"><button id="audio-pause" class="audio-primary">⏸ Pause</button><button id="audio-next" class="audio-secondary">⏭ Suivant</button></div><button id="audio-stop" class="audio-secondary">■ Terminer ma séance</button><p class="audio-caption">Tu peux écouter ou répéter pendant la pause.</p></div><div class="audio-card" id="audio-end" hidden><h3>🌸 Séance terminée !</h3><p id="audio-summary"></p><button id="audio-again" class="audio-primary">Refaire une séance</button></div></div></section>`;
+<button id="oral-next" class="audio-primary" hidden>Question suivante</button><button id="oral-stop" class="audio-secondary" hidden>Terminer la séance</button><small class="audio-caption" style="display:block;margin-top:12px">Version 27</small></div><div class="audio-card" id="audio-setup"><strong>Qu’est-ce que tu veux écouter ?</strong><p class="audio-caption">L’audio s’enchaîne tout seul, avec des pauses pour répéter.</p><div class="audio-grid" id="audio-modes"><button data-mode="lesson">Verbes validés puis phrases</button><button data-mode="listen-verbs">Verbes seuls</button><button data-mode="listen-phrases">Phrases seules</button><button class="active" data-mode="mixed">Anciens verbes · quiz sans micro</button></div><div class="audio-setting"><label for="audio-duration">Durée</label><select id="audio-duration"><option value="10">10 minutes</option><option value="20" selected>20 minutes</option><option value="30">30 minutes</option></select></div><div class="audio-setting"><label for="audio-wait">Pause pour répéter</label><select id="audio-wait"><option value="5">5 secondes</option><option value="8" selected>8 secondes</option><option value="12">12 secondes</option></select></div><div class="audio-setting"><label for="audio-speed">Vitesse de la voix</label><select id="audio-speed"><option value="0.76">Lente</option><option value="0.88" selected>Normale douce</option><option value="1">Naturelle</option></select></div><button id="audio-start" class="audio-primary">▶ Commencer ma séance</button><p class="audio-caption">La voix utilise le moteur vocal disponible sur ton iPhone. Laisse Safari ouvert et le téléphone déverrouillé pendant la lecture : la voix peut s'arrêter si l'écran s'éteint.</p></div><div class="audio-card" id="audio-playback" hidden><div style="display:flex;justify-content:space-between;gap:6px;align-items:center"><span id="audio-counter" class="audio-pill">Question 1</span><span id="audio-clock" class="audio-caption">20:00</span></div><div class="audio-progress"><div id="audio-bar"></div></div><div class="audio-visual" style="margin-top:15px"><div id="audio-phase" class="audio-caption">Préparation…</div><div class="audio-big" id="audio-question" lang="he" dir="auto">🎧</div><div id="audio-answer" class="audio-subtle" hidden><strong>Réponse</strong><div id="audio-translation" style="font-size:20px;margin-top:7px"></div><div id="audio-memo" class="audio-ph"></div></div></div><p id="audio-status" class="audio-status" aria-live="polite"></p><div class="audio-control-row"><button id="audio-pause" class="audio-primary">⏸ Pause</button><button id="audio-next" class="audio-secondary">⏭ Suivant</button></div><button id="audio-stop" class="audio-secondary">■ Terminer ma séance</button><p class="audio-caption">Tu peux écouter ou répéter pendant la pause.</p></div><div class="audio-card" id="audio-end" hidden><h3>🌸 Séance terminée !</h3><p id="audio-summary"></p><button id="audio-again" class="audio-primary">Refaire une séance</button></div></div></section>`;
 const holder=document.createElement('div');holder.innerHTML=html;while(holder.firstChild)document.body.appendChild(holder.firstChild);
 const $=id=>document.getElementById(id), panel=$('audio-panel');
-let mode='lesson',state='idle',round=0,started=0,ends=0,taskSerial=0,activeUtterance=null,waitTimer=0,clockTimer=0,delayResolve=null,lastIds=[],wake=null;
+let mode='mixed',state='idle',round=0,started=0,ends=0,taskSerial=0,activeUtterance=null,waitTimer=0,clockTimer=0,delayResolve=null,lastIds=[],wake=null;
 let voiceHe=null,voiceFr=null,seen=[],cursor=0,pausedAt=0;
 const lessonRows=[["לְהִתְנַגֵּד", "lehitnagèd", "s’opposer", "קשה להתנגד להצעה הזאת.", "Il est difficile de s’opposer à cette proposition."], ["לְהִשְׁתַּכְנֵעַ", "lehishtaknéa", "se laisser convaincre", "אני צריכה עוד זמן כדי להשתכנע.", "J’ai besoin de plus de temps pour me laisser convaincre."], ["לְהִתְחַשֵּׁב", "lehitkhashèv", "tenir compte de", "צריך להתחשב בשעות של כולם.", "Il faut tenir compte des horaires de tout le monde."], ["לְהִמָּנַע", "lehimana", "éviter de", "אני מנסה להימנע מוויכוחים.", "J’essaie d’éviter les disputes."], ["לְהִתְרַשֵּׁם", "lehitrashèm", "être impressionnée", "קל להתרשם מהעבודה שלה.", "Il est facile d’être impressionnée par son travail."], ["לְהִתְמוֹדֵד", "lehitmodèd", "faire face à", "אני לומדת להתמודד עם הלחץ.", "J’apprends à faire face au stress."], ["לְהַשְׁפִּיעַ", "lehashpía", "influencer", "זה יכול להשפיע על ההחלטה שלי.", "Ça peut influencer ma décision."], ["לְהִתְעַכֵּב", "lehitakèv", "prendre du retard", "אני עלולה להתעכב בגלל הפקקים.", "Je risque de prendre du retard à cause des embouteillages."], ["לְהִתְבַּטֵּא", "lehitbaté", "s’exprimer", "קל לי יותר להתבטא בצרפתית.", "C’est plus facile pour moi de m’exprimer en français."], ["לְהַצְדִּיק", "lehatsdik", "justifier", "איך אפשר להצדיק מחיר כזה?", "Comment peut-on justifier un prix pareil ?"], ["לְהִתְלַוּוֹת", "lehitlavot", "accompagner quelqu’un", "את רוצה להתלוות אליי לפגישה?", "Tu veux m’accompagner au rendez-vous ?"], ["לְהַפְנוֹת", "lehafnot", "orienter quelqu’un vers", "הרופאה יכולה להפנות אותי למומחה.", "La médecin peut m’orienter vers un spécialiste."], ["לְהַקְפִּיד", "lehakpid", "veiller à", "חשוב להקפיד על שעות השינה.", "Il est important de veiller à ses heures de sommeil."], ["לְהַשְׁלִים", "lehashlim", "compléter", "אני צריכה להשלים את הטופס.", "Je dois compléter le formulaire."], ["לְהִתְחָרֵט", "lehitkharèt", "regretter", "אני לא רוצה להתחרט אחר כך.", "Je ne veux pas regretter après."], ["לְהִתְאַמֵּץ", "lehitamèts", "faire des efforts", "צריך להתאמץ כדי להתקדם.", "Il faut faire des efforts pour progresser."], ["לְהַבְחִין", "lehavkhin", "distinguer", "קשה לי להבחין בין שני הצלילים.", "J’ai du mal à distinguer les deux sons."], ["לְהַתְאִים", "lehatim", "convenir", "יום ראשון יכול להתאים לכולן.", "Dimanche peut convenir à toutes."], ["לְהִתְרַכֵּז", "lehitrakèz", "se concentrer", "קשה לי להתרכז כשיש רעש.", "J’ai du mal à me concentrer quand il y a du bruit."], ["לְהִתְעַלֵּם", "lehitalèm", "ignorer", "אני לא יכולה להתעלם מההודעה הזאת.", "Je ne peux pas ignorer ce message."]];
 const canonical = value => String(value).normalize('NFD')
@@ -775,12 +778,92 @@ const lesson = lessonRows.map(([he, ph, fr, example, ef]) => {
 });
 store.oralHits ??= {};
 const known = entry => entry.aliases.some(word => store.known[word.id]);
+store.writtenVerbs ??= {};
+const unlocked = () => lesson.filter(entry => store.writtenVerbs[entry.key] === true);
+window.unlockWrittenVerb = word => {
+  const entry = lesson.find(item => item.aliases.some(alias => alias.id === word?.id));
+  if (!entry || store.writtenVerbs[entry.key] === true) return;
+  store.writtenVerbs[entry.key] = true;
+  save();
+};
+const revisionRows = [
+  ['levare','Je veux me renseigner sur le prix.','אני רוצה לברר מה המחיר.'],
+  ['levater','Je ne veux pas renoncer à ce projet.','אני לא רוצה לוותר על הפרויקט הזה.'],
+  ['lehamlits','Tu peux me recommander un restaurant ?', 'את יכולה להמליץ לי על מסעדה?'],
+  ['lehatsliah','Je veux réussir à parler hébreu.', 'אני רוצה להצליח לדבר עברית.'],
+  ['cours_לעדכן','Peux-tu me tenir au courant demain ?', 'את יכולה לעדכן אותי מחר?'],
+  ['cours_לדחות','Il faut reporter le rendez-vous.', 'צריך לדחות את הפגישה.'],
+  ['cours_להתלבט','Je peux encore hésiter entre les deux.', 'אני עדיין יכולה להתלבט בין שתי האפשרויות.'],
+  ['daily_לבדוק','Je préfère vérifier avant.', 'אני מעדיפה לבדוק לפני.'],
+  ['daily_להחליף','Je veux échanger ce produit.', 'אני רוצה להחליף את המוצר הזה.'],
+  ['daily_לקבוע','Je veux prendre rendez-vous.', 'אני רוצה לקבוע תור.'],
+  ['daily_להתרגל','Il me faut du temps pour m’habituer.', 'אני צריכה זמן כדי להתרגל.'],
+  ['daily_להסתדר','Je peux me débrouiller seule.', 'אני יכולה להסתדר לבד.'],
+  ['lesson_lehitnatsel','Je veux m’excuser pour le retard.', 'אני רוצה להתנצל על האיחור.'],
+  ['lesson_leVade','Je veux m’assurer que j’ai bien compris.', 'אני רוצה לוודא שהבנתי נכון.']
+];
+const revisions = revisionRows.flatMap(([id, ef, example]) => {
+  const word = WORDS.find(item => item.id === id);
+  if (!word) return [];
+  return [{...word, key: canonical(word.he), aliases: [word], ef, example}];
+});
 const run = $('oral-practice');
+const written = document.createElement('section');
+written.className = 'card';
+written.hidden = true;
+written.innerHTML = `<h3>Nouveaux verbes · à l’écrit</h3><p id="written-progress"></p>
+<form id="written-form"><p id="written-prompt"></p>
+<label for="written-answer">Écris le verbe en hébreu</label>
+<input id="written-answer" dir="rtl" lang="he" autocomplete="off" style="display:block;width:100%;padding:10px;font:inherit;margin:8px 0">
+<button class="btn" id="written-submit">Valider</button>
+<button type="button" class="btn secondary" id="written-reveal">Voir la réponse</button></form>
+<p id="written-feedback" aria-live="polite"></p>
+<button type="button" class="btn" id="written-next" hidden>Verbe suivant</button>
+<button type="button" class="btn secondary" id="written-close">Fermer</button>`;
+$('audio-setup').before(written);
+let writtenQueue = [], writing;
+function writtenNext() {
+  writing = writtenQueue.shift();
+  $('written-progress').textContent = unlocked().length + ' / ' + lesson.length + ' verbes débloqués à l’oral';
+  $('written-form').hidden = !writing;
+  $('written-next').hidden = true;
+  $('written-answer').value = '';
+  $('written-answer').disabled = $('written-submit').disabled = $('written-reveal').disabled = false;
+  $('written-feedback').textContent = writing ? '' : 'Tous les nouveaux verbes sont prêts pour l’oral.';
+  $('written-prompt').textContent = writing?.fr || '';
+}
+function writtenCheck(reveal) {
+  if (!writing || $('written-submit').disabled) return;
+  const response = $('written-answer').value.trim();
+  if (!reveal && !response) return;
+  const good = !reveal && matchesVerb(writing, response);
+  if (good) window.unlockWrittenVerb(writing.word);
+  else writtenQueue.push(writing);
+  $('written-feedback').textContent = good ? 'Bravo, ce verbe est débloqué à l’oral.' : writing.he + ' · ' + writing.ph + '. Il reviendra dans l’exercice.';
+  $('written-progress').textContent = unlocked().length + ' / ' + lesson.length + ' verbes débloqués à l’oral';
+  $('written-answer').disabled = $('written-submit').disabled = $('written-reveal').disabled = true;
+  $('written-next').hidden = false;
+}
+$('written-form').addEventListener('submit', event => { event.preventDefault(); writtenCheck(false); });
+$('written-reveal').onclick = () => writtenCheck(true);
+$('written-next').onclick = writtenNext;
+$('written-close').onclick = () => $('audio-close').click();
+document.addEventListener('click', event => {
+  if (!event.target.closest('[data-new-verbs-written]')) return;
+  stopPractice();
+  exit();
+  panel.hidden = false;
+  run.hidden = true;
+  $('audio-setup').hidden = true;
+  written.hidden = false;
+  writtenQueue = lesson.filter(entry => !store.writtenVerbs[entry.key]);
+  writtenNext();
+});
 const SpeechRecognitionAPI = window.SpeechRecognition || window.webkitSpeechRecognition;
 const canSpeak = () => SpeechRecognitionAPI && window.isSecureContext && 'speechSynthesis' in window;
 let practiceKind, queue = [], current, recognition, answered = false;
 let session = 0, automatic = false, responseTimer;
-let releaseVoice, practiceWake;
+let releaseVoice, practiceWake, retriedQuestion = false, thinkUntil = 0, thinkTimer;
 
 function stopMic() {
   const active = recognition;
@@ -791,6 +874,7 @@ function stopPractice() {
   session++;
   automatic = false;
   clearTimeout(responseTimer);
+  clearTimeout(thinkTimer);
   stopMic();
   if (releaseVoice) releaseVoice();
   if ('speechSynthesis' in window) speechSynthesis.cancel();
@@ -824,6 +908,7 @@ async function practiceNext() {
   const token = session;
   current = queue.shift();
   answered = false;
+  retriedQuestion = false;
   $('oral-question').hidden = !current;
   const end = practiceKind === 'phrases' ? 'Série de phrases terminée.' :
     'Tous les verbes de cette série sont dans « Je connais déjà ». Tu peux les revoir dans Phrases.';
@@ -849,23 +934,54 @@ async function practiceNext() {
     if (token !== session) return;
     if (!phrasePlayed) { audioFailure(); return; }
   }
+  thinkUntil = Date.now() + (+$('oral-think').value || 10) * 1000;
   openMic(token);
 }
 function audioFailure() {
   stopPractice();
   $('oral-feedback').textContent = 'Safari n’a pas pu lire la voix du jeu. Rouvre la page dans Safari et relance la séance.';
 }
-function micFailure() {
+const micMessages = {
+  'not-allowed': 'Safari a refusé la reconnaissance vocale. Vérifie l’accès au micro pour ce site.',
+  'service-not-allowed': 'Safari a bloqué le service de reconnaissance vocale.',
+  'audio-capture': 'Safari n’a pas réussi à capter le son du micro.',
+  'language-not-supported': 'Safari indique que la reconnaissance vocale en hébreu est indisponible.',
+  'network': 'Le service de reconnaissance vocale est inaccessible. Vérifie ta connexion.',
+  'timeout': 'Safari n’a pas renvoyé de résultat. Ferme complètement Safari, puis rouvre le jeu et relance la séance.',
+  'aborted': 'Safari a interrompu la reconnaissance vocale.',
+  'start': 'Safari n’a pas réussi à démarrer le service de reconnaissance vocale.'
+};
+async function micFailure(reason) {
+  const recoverable = ['timeout', 'aborted', 'network', 'audio-capture', 'start'].includes(reason);
+  if (recoverable && !retriedQuestion && current) {
+    const token = session;
+    retriedQuestion = true;
+    clearTimeout(responseTimer);
+    stopMic();
+    $('oral-feedback').textContent = 'Le micro a été interrompu. Je repose la même question…';
+    const prompt = practiceKind === 'verbs' ? current.fr : current.ef;
+    const played = await say('Je répète. ' + prompt, 'fr-FR');
+    if (token !== session) return;
+    if (!played) { audioFailure(); return; }
+    if (practiceKind === 'phrases') {
+      const phrasePlayed = await say($('oral-context').textContent, 'he-IL');
+      if (token !== session) return;
+      if (!phrasePlayed) { audioFailure(); return; }
+    }
+    openMic(token);
+    return;
+  }
   stopPractice();
-  $('oral-feedback').textContent = 'Le micro s’est arrêté. Vérifie l’autorisation du micro dans Safari, puis relance la séance.';
-  say('Le micro s’est arrêté.', 'fr-FR');
+  $('oral-feedback').textContent = (micMessages[reason] || 'Safari a signalé un problème de reconnaissance vocale.')
+    + ' (' + reason + ')';
+  say('La reconnaissance vocale s’est arrêtée.', 'fr-FR');
 }
 function openMic(token) {
   const mic = new SpeechRecognitionAPI();
   recognition = mic;
   mic.lang = 'he-IL';
   mic.continuous = false;
-  let transcript = '';
+  let transcript = '', failure;
   mic.onstart = () => {
     if (recognition === mic) $('oral-feedback').textContent = 'Je t’écoute…';
   };
@@ -877,19 +993,26 @@ function openMic(token) {
     }
   };
   mic.onerror = event => {
-    if (recognition === mic && !['no-speech', 'aborted'].includes(event.error)) micFailure();
+    if (recognition !== mic || event.error === 'no-speech') return;
+    failure = event.error;
+    if (['not-allowed', 'service-not-allowed', 'language-not-supported'].includes(failure)) micFailure(failure);
   };
   mic.onend = () => {
     if (recognition !== mic || token !== session) return;
     recognition = null;
     clearTimeout(responseTimer);
     // Let Safari release its recording session before speaking again.
-    checkResponse(transcript.trim(), !transcript.trim());
+    if (failure) { micFailure(failure); return; }
+    const answer = transcript.trim();
+    if (answer) { checkResponse(answer); return; }
+    thinkTimer = setTimeout(() => {
+      if (token === session) checkResponse('', true);
+    }, Math.max(0, thinkUntil - Date.now()));
   };
   responseTimer = setTimeout(() => {
-    if (recognition === mic && token === session) micFailure();
+    if (recognition === mic && token === session) micFailure(failure || 'timeout');
   }, 20000);
-  try { mic.start(); } catch { micFailure(); }
+  try { mic.start(); } catch (error) { micFailure(error.name === 'NotAllowedError' ? 'not-allowed' : 'start'); }
 }
 function practiceStart(kind) {
   stopPractice();
@@ -904,7 +1027,14 @@ function practiceStart(kind) {
   $('oral-verbs').classList.toggle('active', kind === 'verbs');
   $('oral-phrases').classList.toggle('active', kind === 'phrases');
   $('oral-instruction').textContent = kind === 'verbs' ? 'Dis le verbe en hébreu.' : 'Dis le verbe manquant en hébreu.';
-  queue = shuffle(kind === 'verbs' ? lesson.filter(entry => !known(entry)) : lesson);
+  const newSeries = $('oral-series').value === 'new';
+  const entries = newSeries ? unlocked() : revisions;
+  if (newSeries && !entries.length) {
+    $('oral-stop').hidden = true;
+    $('oral-feedback').textContent = 'Écris correctement un nouveau verbe dans un exercice pour le débloquer à l’oral.';
+    return;
+  }
+  queue = shuffle(kind === 'verbs' ? entries.filter(entry => !known(entry)) : entries);
   const token = session;
   const needsWake = automatic && queue.length > 0;
   practiceNext();
@@ -955,7 +1085,7 @@ async function checkResponse(response, timedOut = false) {
   $('oral-answer').value = response;
   $('oral-expected').textContent = expected;
   $('oral-phonetic').textContent = verb ? entry.ph : '';
-  $('oral-correction').hidden = false;
+  $('oral-correction').hidden = true;
   if (timedOut) $('oral-feedback').textContent = 'Je n’ai pas entendu de réponse.';
   $('oral-next').hidden = automatic;
   $('oral-validate').disabled = true;
@@ -982,7 +1112,8 @@ $('oral-stop').onclick = () => {
 $('oral-verbs').onclick = () => practiceStart('verbs');
 $('oral-phrases').onclick = () => practiceStart('phrases');
 $('oral-listen-tab').onclick = () => {
-  if (run.hidden) return;
+  if (run.hidden && written.hidden) return;
+  written.hidden = true;
   stopPractice();
   run.hidden = true;
   $('audio-setup').hidden = false;
@@ -992,6 +1123,7 @@ $('oral-listen-tab').onclick = () => {
 };
 $('oral-practice-tab').onclick = () => {
   if (!run.hidden) return;
+  written.hidden = true;
   exit();
   panel.hidden = false;
   $('audio-setup').hidden = true;
@@ -1006,54 +1138,16 @@ $('oral-practice-tab').onclick = () => {
     : 'Tu peux écrire ta réponse ici. Pour répondre au micro, ouvre l’application depuis une adresse HTTPS dans un navigateur compatible.';
 };
 
-const sentences=[
-['אני רוצה לברר אם התור שלי עדיין בתוקף.','Je veux vérifier si mon rendez-vous est toujours valable.','לְבָרֵר = se renseigner.'],
-['לצערי, הדירה חורגת מהתקציב שלנו.','Malheureusement, cet appartement dépasse notre budget.','חוֹרֵג = dépasse ; תַּקְצִיב = budget.'],
-['אני מעדיפה לבדוק לפני שאני מחליטה.','Je préfère vérifier avant de décider.','מַעֲדִיפָה = je préfère.'],
-['את יכולה לעדכן אותי מחר בבוקר?','Peux-tu me tenir au courant demain matin ?','לְעַדְכֵּן = mettre à jour / informer.'],
-['אני צריכה לדחות את הפגישה ליום ראשון.','Je dois reporter le rendez-vous à dimanche.','לִדְחוֹת = reporter.'],
-['אנחנו נוותר על הביקור הפעם.','Nous renoncerons à la visite cette fois.','לְוַתֵּר עַל = renoncer à.'],
-['אני רוצה לוודא שהבנתי נכון.','Je veux être sûre d’avoir bien compris.','לְוַדֵּא = s’assurer / vérifier.'],
-['אפשר לקבוע תור לשבוע הבא?','Peut-on fixer un rendez-vous pour la semaine prochaine ?','לִקְבּוֹעַ תּוֹר = prendre rendez-vous.'],
-['אני מתנצלת על האיחור.','Je m’excuse pour le retard.','לְהִתְנַצֵּל = s’excuser.'],
-['אני ממליצה על הטיפול הזה.','Je recommande ce soin.','לְהַמְלִיץ = recommander.'],
-['המורה הודיעה שהמבחן נדחה.','La maîtresse a annoncé que l’examen était reporté.','הוֹדִיעָה = a annoncé.'],
-['אני מנסה לדבר יותר בעברית בכל יום.','J’essaie de parler davantage hébreu chaque jour.','לְנַסּוֹת = essayer.'],
-['היום הצלחתי להבין את כל ההודעה.','Aujourd’hui, j’ai réussi à comprendre tout le message.','הִצְלַחְתִּי = j’ai réussi.'],
-['אני לא מסכימה איתך בנושא הזה.','Je ne suis pas d’accord avec toi sur ce sujet.','לְהַסְכִּים עִם = être d’accord avec.'],
-['לא נעים לי לבקש שוב.','Je suis gênée de demander encore.','לֹא נָעִים לִי = je suis gênée.'],
-['אני מתלבטת בין שתי אפשרויות.','J’hésite entre deux possibilités.','לְהִתְלַבֵּט = hésiter entre des choix.'],
-['אני מסתמכת על מה שאמרת לי.','Je me fie à ce que tu m’as dit.','לְהִסְתַּמֵּךְ עַל = se fier à.'],
-['אני צריכה לתאם שעה שמתאימה לכולנו.','Je dois coordonner une heure qui nous convient à tous.','לְתָאֵם = coordonner.'],
-['אני רוצה להזמין אותך אליי הביתה.','Je veux t’inviter chez moi.','לְהַזְמִין = inviter ou commander.'],
-['הייתי רוצה להחליף את המוצר הזה.','J’aimerais échanger ce produit.','לְהַחְלִיף = échanger / remplacer.'],
-['אני לא יכולה להגיע היום, אולי מחר.','Je ne peux pas venir aujourd’hui, peut-être demain.','לְהַגִּיעַ = arriver / venir.'],
-['היא ביקשה שאשלח לה את המסמך.','Elle m’a demandé de lui envoyer le document.','מִסְמָךְ = document.'],
-['מחר יש לי אסיפת הורים בבית הספר.','Demain, j’ai une réunion de parents à l’école.','אֲסֵפַת הוֹרִים = réunion de parents.'],
-['אני צריכה לברר כמה זה עולה.','Je dois me renseigner sur le prix.','כַּמָּה זֶה עוֹלֶה = combien ça coûte ?'],
-['את יכולה להסביר לי שוב, בבקשה?','Peux-tu m’expliquer encore une fois, s’il te plaît ?','לְהַסְבִּיר = expliquer.'],
-['לא התכוונתי לפגוע בך.','Je n’avais pas l’intention de te blesser.','לְהִתְכַּוֵּן = avoir l’intention.'],
-['אני מנסה להתרגל לשפה החדשה.','J’essaie de m’habituer à la nouvelle langue.','לְהִתְרַגֵּל = s’habituer.'],
-['אפשר לקבל אישור בכתב?','Puis-je recevoir une attestation écrite ?','אִישׁוּר = autorisation / attestation.'],
-['היא לא הגיעה בגלל הפקקים.','Elle n’est pas venue à cause des embouteillages.','בִּגְלַל = à cause de.'],
-['אני מקווה שהכול יסתדר בקרוב.','J’espère que tout va s’arranger bientôt.','לְהִסְתַּדֵּר = s’arranger / se débrouiller.'],
-['אני רוצה לנצל את הזמן כדי ללמוד.','Je veux profiter du temps pour apprendre.','לְנַצֵּל = profiter de / exploiter.'],
-['אני מעריכה מאוד את העזרה שלך.','J’apprécie beaucoup ton aide.','לְהַעֲרִיךְ = apprécier / estimer.'],
-['תוכלי להעביר לי את ההודעה?','Pourrais-tu me transmettre le message ?','לְהַעֲבִיר = transmettre.'],
-['הילדים צריכים להתארגן לפני בית הספר.','Les enfants doivent se préparer avant l’école.','לְהִתְאַרְגֵּן = s’organiser / se préparer.'],
-['אני מתנדבת כי חשוב לי לעזור.','Je suis bénévole parce que c’est important pour moi d’aider.','נְדָבָה = un don ; לְהִתְנַדֵּב = être bénévole.'],
-['אתמול שכחתי לענות להודעה.','Hier, j’ai oublié de répondre au message.','לִשְׁכּוֹחַ = oublier.']
-];
-const phraseGlosses=[[["אני", "je"], ["רוצה", "veux"], ["לברר", "me renseigner"], ["אם", "si"], ["התור שלי", "mon rendez-vous"], ["עדיין", "encore"], ["בתוקף", "valable"]], [["לצערי", "malheureusement"], ["הדירה", "l’appartement"], ["חורגת", "dépasse"], ["מהתקציב", "le budget"], ["שלנו", "notre"]], [["אני", "je"], ["מעדיפה", "préfère"], ["לבדוק", "vérifier"], ["לפני", "avant"], ["שאני מחליטה", "de décider"]], [["את יכולה", "peux-tu"], ["לעדכן", "me tenir au courant"], ["אותי", "moi"], ["מחר", "demain"], ["בבוקר", "le matin"]], [["אני", "je"], ["צריכה", "dois"], ["לדחות", "reporter"], ["את הפגישה", "le rendez-vous"], ["ליום ראשון", "à dimanche"]], [["אנחנו", "nous"], ["נוותר", "renoncerons"], ["על הביקור", "à la visite"], ["הפעם", "cette fois"]], [["אני", "je"], ["רוצה", "veux"], ["לוודא", "vérifier"], ["שהבנתי", "que j’ai compris"], ["נכון", "correctement"]], [["אפשר", "est-il possible"], ["לקבוע תור", "prendre rendez-vous"], ["לשבוע הבא", "pour la semaine prochaine"]], [["אני", "je"], ["מתנצלת", "m’excuse"], ["על האיחור", "pour le retard"]], [["אני", "je"], ["ממליצה", "recommande"], ["על הטיפול הזה", "ce soin"]], [["המורה", "la maîtresse"], ["הודיעה", "a annoncé"], ["שהמבחן", "que l’examen"], ["נדחה", "est reporté"]], [["אני", "je"], ["מנסה", "essaie"], ["לדבר", "de parler"], ["יותר", "davantage"], ["בעברית", "en hébreu"], ["בכל יום", "chaque jour"]], [["היום", "aujourd’hui"], ["הצלחתי", "j’ai réussi"], ["להבין", "à comprendre"], ["את כל ההודעה", "tout le message"]], [["אני", "je"], ["לא", "ne...pas"], ["מסכימה", "suis d’accord"], ["איתך", "avec toi"], ["בנושא הזה", "sur ce sujet"]], [["לא נעים לי", "je suis gênée"], ["לבקש", "de demander"], ["שוב", "encore"]], [["אני", "je"], ["מתלבטת", "hésite"], ["בין", "entre"], ["שתי", "deux"], ["אפשרויות", "possibilités"]], [["אני", "je"], ["מסתמכת", "me fie"], ["על", "à"], ["מה שאמרת לי", "ce que tu m’as dit"]], [["אני", "je"], ["צריכה", "dois"], ["לתאם", "coordonner"], ["שעה", "une heure"], ["שמתאימה", "qui convient"], ["לכולנו", "à nous tous"]], [["אני", "je"], ["רוצה", "veux"], ["להזמין", "inviter"], ["אותך", "toi"], ["אליי הביתה", "chez moi"]], [["הייתי רוצה", "j’aimerais"], ["להחליף", "échanger"], ["את המוצר הזה", "ce produit"]], [["אני", "je"], ["לא יכולה", "ne peux pas"], ["להגיע", "venir"], ["היום", "aujourd’hui"], ["אולי", "peut-être"], ["מחר", "demain"]], [["היא", "elle"], ["ביקשה", "a demandé"], ["שאשלח", "que j’envoie"], ["לה", "à elle"], ["את המסמך", "le document"]], [["מחר", "demain"], ["יש לי", "j’ai"], ["אסיפת הורים", "réunion de parents"], ["בבית הספר", "à l’école"]], [["אני", "je"], ["צריכה", "dois"], ["לברר", "me renseigner"], ["כמה", "combien"], ["זה", "ça"], ["עולה", "coûte"]], [["את יכולה", "peux-tu"], ["להסביר", "m’expliquer"], ["לי", "à moi"], ["שוב", "encore"], ["בבקשה", "s’il te plaît"]], [["לא", "ne...pas"], ["התכוונתי", "j’avais l’intention"], ["לפגוע", "de blesser"], ["בך", "toi"]], [["אני", "je"], ["מנסה", "essaie"], ["להתרגל", "de m’habituer"], ["לשפה החדשה", "à la nouvelle langue"]], [["אפשר", "est-il possible"], ["לקבל", "de recevoir"], ["אישור", "une attestation"], ["בכתב", "par écrit"]], [["היא", "elle"], ["לא הגיעה", "n’est pas venue"], ["בגלל", "à cause de"], ["הפקקים", "les embouteillages"]], [["אני", "je"], ["מקווה", "espère"], ["שהכול", "que tout"], ["יסתדר", "s’arrangera"], ["בקרוב", "bientôt"]], [["אני", "je"], ["רוצה", "veux"], ["לנצל", "profiter de"], ["את הזמן", "le temps"], ["כדי", "afin de"], ["ללמוד", "apprendre"]], [["אני", "je"], ["מעריכה", "apprécie"], ["מאוד", "beaucoup"], ["את העזרה שלך", "ton aide"]], [["תוכלי", "pourrais-tu"], ["להעביר", "transmettre"], ["לי", "à moi"], ["את ההודעה", "le message"]], [["הילדים", "les enfants"], ["צריכים", "doivent"], ["להתארגן", "se préparer"], ["לפני", "avant"], ["בית הספר", "l’école"]], [["אני", "je"], ["מתנדבת", "suis bénévole"], ["כי", "parce que"], ["חשוב לי", "c’est important pour moi"], ["לעזור", "d’aider"]], [["אתמול", "hier"], ["שכחתי", "j’ai oublié"], ["לענות", "de répondre"], ["להודעה", "au message"]]];
-function vocabs(){let available=(typeof WORDS!=='undefined'?WORDS:[]).filter(w=>w.he&&w.fr&&w.fr.length<58&&w.he.length<38);const used=new Set();const list=[];for(const w of available){const id=w.he.replace(/[\u0591-\u05c7]/g,'');if(used.has(id))continue;used.add(id);list.push(w)}return list}
 const shuffle=a=>a.slice().sort(()=>Math.random()-.5);
 function makeDeck(){
- const verbs = lesson.map(entry => ({...entry, kind:'lesson-verb'}));
- const examples = lesson.map(entry => ({...entry, he:entry.example, fr:entry.ef, kind:'lesson-phrase'}));
+ const available = unlocked();
+ const verbs = available.map(entry => ({...entry, kind:'lesson-verb'}));
+ const examples = available.map(entry => ({...entry, he:entry.example, fr:entry.ef, kind:'lesson-phrase'}));
  if (mode === 'lesson') return [...verbs, ...examples];
  if (mode === 'listen-verbs') return verbs;
  if (mode === 'listen-phrases') return examples;
-let words=shuffle(vocabs()).map(w=>({id:'w'+(w.id||w.he),he:w.he,fr:w.fr,memo:w.memo||'',ph:w.ph||'',kind:'word'}));let phrases=shuffle(sentences.map((s,i)=>({id:'p'+i,he:s[0],fr:s[1],memo:s[2],parts:phraseGlosses[i],kind:'phrase'})));if(mode==='words')return words;if(mode==='phrases')return phrases;if(mode==='reverse')return shuffle([...words,...phrases]);let out=[];while(words.length||phrases.length){for(let j=0;j<2&&words.length;j++)out.push(words.shift());if(phrases.length)out.push(phrases.shift());}return out}
+ return shuffle(revisions.map(entry => ({...entry, kind:'word'})));
+}
 function voices(){if(!('speechSynthesis' in window))return;const vv=speechSynthesis.getVoices();voiceHe=vv.find(x=>/^he[-_]/i.test(x.lang)&&/premium|enhanced/i.test(x.name))||vv.find(x=>/^he[-_]/i.test(x.lang))||null;voiceFr=vv.find(x=>/^fr[-_]/i.test(x.lang))||null}
 function silence(){clearTimeout(waitTimer);if(delayResolve){const r=delayResolve;delayResolve=null;r()}if('speechSynthesis' in window){speechSynthesis.cancel()}activeUtterance=null}
 function speakText(txt,lang,token){return new Promise(resolve=>{if(token!==taskSerial||state!=='playing'){resolve();return}if(!('speechSynthesis' in window)){resolve();return}voices();const u=new SpeechSynthesisUtterance(String(txt));u.lang=lang;u.rate=(+($('audio-speed').value)||.88)*(lang==='fr-FR'?1.03:1);u.pitch=1;u.volume=1;if(lang==='he-IL'&&voiceHe)u.voice=voiceHe;if(lang==='fr-FR'&&voiceFr)u.voice=voiceFr;let finished=false;const done=()=>{if(finished)return;finished=true;activeUtterance=null;resolve()};u.onend=done;u.onerror=done;activeUtterance=u;try{speechSynthesis.speak(u)}catch(e){done()} });}
@@ -1062,27 +1156,6 @@ function safe(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
 function changeStatus(t){$('audio-status').textContent=t}
 function item(){if(cursor>=seen.length){if(mode!=='mixed')return null;seen=makeDeck();cursor=0}return seen[cursor++]}
 function countdown(){if(state!=='playing')return;const left=Math.max(0,Math.ceil((ends-Date.now())/1000));$('audio-clock').textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');$('audio-bar').style.width=(100*Math.min(1,(Date.now()-started)/(ends-started)))+'%';if(left===0)finish()}
-async function explainPhrase(w,token){
-  // A spoken bilingual vocabulary breakdown — not the full sentence translation.
-  $('audio-translation').textContent='Vocabulaire de la phrase';
-  $('audio-memo').textContent=(w.parts||[]).map(p=>p[0]+' → '+p[1]).join(' · ');
-  changeStatus('🎧 Correction orale : les mots un par un…');
-  await speakText('Écoute les mots importants. Reconstruis la phrase toi-même.', 'fr-FR',token);
-  if(token!==taskSerial||state!=='playing')return;
-  for(const pair of (w.parts||[])){
-    await speakText(pair[0],'he-IL',token);
-    if(token!==taskSerial||state!=='playing')return;
-    await delay(250,token);
-    if(token!==taskSerial||state!=='playing')return;
-    await speakText(pair[1],'fr-FR',token);
-    if(token!==taskSerial||state!=='playing')return;
-  }
-  await speakText('Maintenant, retrouve le sens de toute la phrase.', 'fr-FR',token);
-  if(token!==taskSerial||state!=='playing')return;
-  await delay(2500,token);
-  if(token!==taskSerial||state!=='playing')return;
-  await speakText(w.he,'he-IL',token);
-}
 async function listen(w, token) {
   const valid = () => token === taskSerial && state === 'playing';
   const verb = w.kind === 'lesson-verb';
@@ -1095,7 +1168,7 @@ async function listen(w, token) {
   $('audio-translation').textContent = verb ? w.fr : '';
   $('audio-memo').textContent = verb ? w.ph : '';
   changeStatus('Écoute…');
-  if (mode === 'lesson' && round === lesson.length + 1) {
+  if (mode === 'lesson' && round === seen.findIndex(entry => entry.kind === 'lesson-phrase') + 1) {
     await speakText('Passons aux phrases.', 'fr-FR', token);
   }
   await speakText(w.he, 'he-IL', token);
@@ -1124,44 +1197,32 @@ async function next(){
   const w=item();if(!w){finish();return}
   round++;
   if(w.kind.startsWith('lesson-')){await listen(w,token);return}
-  // Reverse mode is for vocabulary only; phrases always start in Hebrew.
-  const reverse=w.kind==='word'&&(mode==='reverse'||(mode==='mixed'&&round%5===0));
-  $('audio-counter').textContent='Question '+round;
-  $('audio-answer').hidden=true;
-  $('audio-question').lang=reverse?'fr':'he';
-  $('audio-question').dir=reverse?'ltr':'rtl';
-  $('audio-question').textContent=reverse?w.fr:w.he;
-  $('audio-phase').textContent=reverse?'Retrouve le mot en hébreu':(w.kind==='phrase'?'Comprends la phrase':'Écoute et traduis');
-  changeStatus('🎧 Écoute…');
-  await speakText(reverse?w.fr:w.he,reverse?'fr-FR':'he-IL',token);
-  if(token!==taskSerial||state!=='playing')return;
-  const n=+$('audio-wait').value||8;
-  changeStatus('🎤 Réponds à voix haute ! '+n+' secondes…');
-  await delay(n*1000,token);
-  if(token!==taskSerial||state!=='playing')return;
-  $('audio-answer').hidden=false;
-  if(w.kind==='phrase'){
-    await explainPhrase(w,token);
-  }else{
-    $('audio-translation').textContent=reverse?w.he:w.fr;
-    $('audio-memo').textContent=w.memo?'💡 '+w.memo:'';
-    changeStatus('🔊 Réponse à voix haute…');
-    await speakText(reverse?w.he:w.fr,reverse?'he-IL':'fr-FR',token);
-    if(token!==taskSerial||state!=='playing')return;
-    // Reinforce pronunciation without making the French voice read Hebrew text.
-    if(!reverse){await delay(300,token);await speakText(w.he,'he-IL',token)}
-  }
-  if(token!==taskSerial||state!=='playing')return;
+  $('audio-counter').textContent = 'Question ' + round;
+  $('audio-answer').hidden = true;
+  $('audio-question').lang = 'fr';
+  $('audio-question').dir = 'ltr';
+  $('audio-question').textContent = w.fr;
+  $('audio-phase').textContent = 'Retrouve le verbe en hébreu';
+  changeStatus('Écoute…');
+  await speakText(w.fr, 'fr-FR', token);
+  if (token !== taskSerial || state !== 'playing') return;
+  const seconds = +$('audio-wait').value || 8;
+  changeStatus('Cherche la réponse… ' + seconds + ' secondes');
+  await delay(seconds * 1000, token);
+  if (token !== taskSerial || state !== 'playing') return;
+  changeStatus('Écoute la correction…');
+  await speakText(w.he, 'he-IL', token);
+  if (token !== taskSerial || state !== 'playing') return;
   changeStatus('Prochaine question…');
   await delay(1100,token);
   if(token===taskSerial&&state==='playing')next();
 }
 async function lockScreen(){try{if('wakeLock'in navigator)wake=await navigator.wakeLock.request('screen')}catch(e){}}
-function start(){if(!('speechSynthesis' in window)){alert('La lecture vocale n’est pas disponible dans ce navigateur. Essaie Safari sur ton iPhone.');return}state='playing';pausedAt=0;round=0;seen=makeDeck();cursor=0;started=Date.now();ends=started+(+$('audio-duration').value)*60000;$('audio-setup').hidden=true;$('audio-end').hidden=true;$('audio-playback').hidden=false;$('audio-pause').textContent='⏸ Pause';clearInterval(clockTimer);clockTimer=setInterval(countdown,1000);countdown();voices();lockScreen();next()}
+function start(){if(mode!=='mixed'&&!unlocked().length){alert('Écris correctement un nouveau verbe dans un exercice pour le débloquer à l’oral.');return}if(!('speechSynthesis' in window)){alert('La lecture vocale n’est pas disponible dans ce navigateur. Essaie Safari sur ton iPhone.');return}state='playing';pausedAt=0;round=0;seen=makeDeck();cursor=0;started=Date.now();ends=started+(+$('audio-duration').value)*60000;$('audio-setup').hidden=true;$('audio-end').hidden=true;$('audio-playback').hidden=false;$('audio-pause').textContent='⏸ Pause';clearInterval(clockTimer);clockTimer=setInterval(countdown,1000);countdown();voices();lockScreen();next()}
 function pause(){if(state==='playing'){state='paused';pausedAt=Date.now();taskSerial++;silence();$('audio-pause').textContent='▶ Reprendre';changeStatus('⏸ En pause.');return}if(state==='paused'){ends+=Date.now()-pausedAt;pausedAt=0;state='playing';$('audio-pause').textContent='⏸ Pause';cursor=Math.max(0,cursor-1);round=Math.max(0,round-1);next()}}
 function finish(){state='idle';taskSerial++;silence();clearInterval(clockTimer);if(wake){try{wake.release()}catch(e){}wake=null}$('audio-playback').hidden=true;$('audio-end').hidden=false;$('audio-summary').textContent='Tu as écouté '+round+' mots ou phrases. Tu peux recommencer ou retourner à tes jeux habituels.'}
 function exit(){state='idle';taskSerial++;silence();clearInterval(clockTimer);if(wake){try{wake.release()}catch(e){}wake=null}panel.hidden=true;$('audio-playback').hidden=true;$('audio-end').hidden=true;$('audio-setup').hidden=false}
-$('audio-launch').addEventListener('click',()=>{panel.hidden=false;window.scrollTo(0,0)});$('audio-close').addEventListener('click',()=>{stopPractice();run.hidden=true;exit();$('oral-listen-tab').classList.add('active');$('oral-practice-tab').classList.remove('active');render()});$('audio-modes').addEventListener('click',e=>{const b=e.target.closest('button[data-mode]');if(!b)return;mode=b.dataset.mode;$('audio-modes').querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b))});$('audio-start').addEventListener('click',start);$('audio-pause').addEventListener('click',pause);$('audio-next').addEventListener('click',()=>{if(state==='paused'){ends+=Date.now()-pausedAt;pausedAt=0;state='playing';$('audio-pause').textContent='⏸ Pause'}next()});$('audio-stop').addEventListener('click',finish);$('audio-again').addEventListener('click',()=>{$('audio-end').hidden=true;$('audio-setup').hidden=false});
+$('audio-launch').addEventListener('click',()=>{panel.hidden=false;window.scrollTo(0,0)});$('audio-close').addEventListener('click',()=>{stopPractice();written.hidden=true;run.hidden=true;exit();$('oral-listen-tab').classList.add('active');$('oral-practice-tab').classList.remove('active');render()});$('audio-modes').addEventListener('click',e=>{const b=e.target.closest('button[data-mode]');if(!b)return;mode=b.dataset.mode;$('audio-modes').querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b))});$('audio-start').addEventListener('click',start);$('audio-pause').addEventListener('click',pause);$('audio-next').addEventListener('click',()=>{if(state==='paused'){ends+=Date.now()-pausedAt;pausedAt=0;state='playing';$('audio-pause').textContent='⏸ Pause'}next()});$('audio-stop').addEventListener('click',finish);$('audio-again').addEventListener('click',()=>{$('audio-end').hidden=true;$('audio-setup').hidden=false});
 if('speechSynthesis' in window){voices();speechSynthesis.addEventListener?.('voiceschanged',voices)}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&state==='playing')lockScreen()});
 })();
