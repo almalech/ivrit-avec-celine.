@@ -779,8 +779,8 @@ const run = $('oral-practice');
 const SpeechRecognitionAPI = window.SpeechRecognition || window.webkitSpeechRecognition;
 const canSpeak = () => SpeechRecognitionAPI && window.isSecureContext && 'speechSynthesis' in window;
 let practiceKind, queue = [], current, recognition, answered = false;
-let session = 0, automatic = false, listening = false, responseTimer, restartTimer;
-let releaseVoice, practiceWake, micRestarts = 0;
+let session = 0, automatic = false, responseTimer;
+let releaseVoice, practiceWake;
 
 function stopMic() {
   const active = recognition;
@@ -789,9 +789,8 @@ function stopMic() {
 }
 function stopPractice() {
   session++;
-  automatic = listening = false;
+  automatic = false;
   clearTimeout(responseTimer);
-  clearTimeout(restartTimer);
   stopMic();
   if (releaseVoice) releaseVoice();
   if ('speechSynthesis' in window) speechSynthesis.cancel();
@@ -803,26 +802,26 @@ function stopPractice() {
 }
 function say(message, lang) {
   return new Promise(resolve => {
-    if (!('speechSynthesis' in window)) { resolve(); return; }
+    if (!('speechSynthesis' in window)) { resolve(false); return; }
     const voice = new SpeechSynthesisUtterance(message);
     voice.lang = lang;
     voice.rate = .88;
     const selected = speechSynthesis.getVoices().find(v => v.lang.startsWith(lang.slice(0, 2)));
     if (selected) voice.voice = selected;
-    const done = () => {
+    const done = played => {
       clearTimeout(timer);
       if (releaseVoice === done) releaseVoice = null;
-      resolve();
+      resolve(played);
     };
-    const timer = setTimeout(() => { speechSynthesis.cancel(); done(); }, 12000);
+    const timer = setTimeout(() => { done(false); speechSynthesis.cancel(); }, 6000);
     releaseVoice = done;
-    voice.onend = voice.onerror = done;
-    try { speechSynthesis.speak(voice); } catch { done(); }
+    voice.onend = () => done(true);
+    voice.onerror = () => done(false);
+    try { speechSynthesis.speak(voice); } catch { done(false); }
   });
 }
 async function practiceNext() {
   const token = session;
-  listening = false;
   current = queue.shift();
   answered = false;
   $('oral-question').hidden = !current;
@@ -841,38 +840,40 @@ async function practiceNext() {
   $('oral-score').textContent = practiceKind === 'verbs' ? (store.oralHits[current.key] || 0) + '/2' : '';
   $('oral-prompt').textContent = practiceKind === 'verbs' ? current.fr : current.ef;
   $('oral-context').textContent = practiceKind === 'verbs' ? '' : current.example.replace(current.key, '…');
-  await say($('oral-prompt').textContent, 'fr-FR');
+  // The first call to speak runs directly inside the tap handler on iOS.
+  const played = await say($('oral-prompt').textContent, 'fr-FR');
   if (token !== session || !automatic) return;
+  if (!played) { audioFailure(); return; }
   if (practiceKind === 'phrases') {
-    await say($('oral-context').textContent.replace('…', ' … '), 'he-IL');
-    if (token !== session || !automatic) return;
+    const phrasePlayed = await say($('oral-context').textContent, 'he-IL');
+    if (token !== session) return;
+    if (!phrasePlayed) { audioFailure(); return; }
   }
-  listening = true;
-  $('oral-feedback').textContent = 'Je t’écoute…';
-  responseTimer = setTimeout(() => checkResponse('', true), 12000);
+  openMic(token);
+}
+function audioFailure() {
+  stopPractice();
+  $('oral-feedback').textContent = 'Safari n’a pas pu lire la voix du jeu. Rouvre la page dans Safari et relance la séance.';
 }
 function micFailure() {
   stopPractice();
-  $('oral-question').hidden = true;
   $('oral-feedback').textContent = 'Le micro s’est arrêté. Vérifie l’autorisation du micro dans Safari, puis relance la séance.';
   say('Le micro s’est arrêté.', 'fr-FR');
 }
-function openMic(token, first = false) {
+function openMic(token) {
   const mic = new SpeechRecognitionAPI();
   recognition = mic;
   mic.lang = 'he-IL';
-  mic.continuous = true;
+  mic.continuous = false;
+  let transcript = '';
   mic.onstart = () => {
-    if (recognition === mic && first) practiceNext();
+    if (recognition === mic) $('oral-feedback').textContent = 'Je t’écoute…';
   };
   mic.onresult = event => {
-    if (recognition !== mic || !listening || token !== session) return;
+    if (recognition !== mic || token !== session) return;
     for (let index = event.resultIndex; index < event.results.length; index++) {
       const result = event.results[index];
-      if (!result.isFinal || !result[0].transcript.trim()) continue;
-      micRestarts = 0;
-      checkResponse(result[0].transcript);
-      break;
+      if (result.isFinal) transcript += ' ' + result[0].transcript;
     }
   };
   mic.onerror = event => {
@@ -881,11 +882,13 @@ function openMic(token, first = false) {
   mic.onend = () => {
     if (recognition !== mic || token !== session) return;
     recognition = null;
-    if (++micRestarts > 3) { micFailure(); return; }
-    restartTimer = setTimeout(() => {
-      if (token === session) openMic(token, first && !current);
-    }, 350);
+    clearTimeout(responseTimer);
+    // Let Safari release its recording session before speaking again.
+    checkResponse(transcript.trim(), !transcript.trim());
   };
+  responseTimer = setTimeout(() => {
+    if (recognition === mic && token === session) micFailure();
+  }, 20000);
   try { mic.start(); } catch { micFailure(); }
 }
 function practiceStart(kind) {
@@ -902,11 +905,10 @@ function practiceStart(kind) {
   $('oral-phrases').classList.toggle('active', kind === 'phrases');
   $('oral-instruction').textContent = kind === 'verbs' ? 'Dis le verbe en hébreu.' : 'Dis le verbe manquant en hébreu.';
   queue = shuffle(kind === 'verbs' ? lesson.filter(entry => !known(entry)) : lesson);
-  if (!automatic || !queue.length) { practiceNext(); return; }
   const token = session;
-  micRestarts = 0;
-  $('oral-feedback').textContent = 'Ouverture du micro…';
-  openMic(token, true);
+  const needsWake = automatic && queue.length > 0;
+  practiceNext();
+  if (!needsWake) return;
   navigator.wakeLock?.request('screen').then(lock => {
     if (session === token) practiceWake = lock;
     else return lock.release();
@@ -921,7 +923,6 @@ function matchesResponse(entry, response) {
 async function checkResponse(response, timedOut = false) {
   if (!current || answered || (!timedOut && !response.trim())) return;
   const token = session;
-  listening = false;
   clearTimeout(responseTimer);
   answered = true;
   const entry = current;
@@ -962,11 +963,14 @@ async function checkResponse(response, timedOut = false) {
     const feedback = timedOut ? 'Je n’ai pas entendu de réponse.' :
       good ? (verb && known(entry) ? 'Bravo, tu connais ce verbe.' : 'Bonne réponse.') :
       'Ce n’est pas la réponse attendue.';
-    await say(feedback, 'fr-FR');
+    const played = await say(feedback, 'fr-FR');
     if (token !== session) return;
+    if (!played) { audioFailure(); return; }
   }
-  await say(expected, 'he-IL');
-  if (token === session && automatic) practiceNext();
+  const played = await say(expected, 'he-IL');
+  if (token !== session || !automatic) return;
+  if (!played) { audioFailure(); return; }
+  practiceNext();
 }
 $('oral-form').addEventListener('submit', event => { event.preventDefault(); checkResponse($('oral-answer').value); });
 $('oral-next').onclick = practiceNext;
