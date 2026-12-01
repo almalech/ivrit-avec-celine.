@@ -750,13 +750,12 @@ const html=`<button id="audio-launch" aria-label="Ouvrir les jeux à l’oral">�
 <div id="oral-question" hidden>
 <p id="oral-instruction" class="audio-caption"></p><span id="oral-score" class="audio-ph"></span>
 <div id="oral-prompt" class="audio-big"></div><p id="oral-context" class="audio-big" lang="he" dir="rtl"></p>
-<button id="oral-repeat" class="audio-secondary">Réécouter la consigne</button>
-<form id="oral-form"><button id="oral-mic" type="button" class="audio-primary">🎙️ Répondre au micro</button>
+<form id="oral-form" hidden>
 <label for="oral-answer">Ta réponse en hébreu</label><input id="oral-answer" dir="rtl" lang="he" autocomplete="off" style="display:block;width:100%;font:inherit;padding:10px;margin:6px 0;border-radius:10px;border:1px solid #a48aa4">
 <button id="oral-validate" class="audio-secondary">Valider</button></form></div>
 <p id="oral-feedback" class="audio-status" aria-live="polite"></p>
-<div id="oral-correction" class="audio-subtle" hidden><div id="oral-expected" class="audio-big" dir="rtl" lang="he"></div><div id="oral-phonetic" class="audio-ph"></div><button id="oral-repeat-answer" class="audio-secondary">Réécouter la correction</button></div>
-<button id="oral-next" class="audio-primary" hidden>Question suivante</button></div><div class="audio-card" id="audio-setup"><strong>Qu’est-ce que tu veux écouter ?</strong><p class="audio-caption">L’audio s’enchaîne tout seul, avec des pauses pour répéter.</p><div class="audio-grid" id="audio-modes"><button class="active" data-mode="lesson">Verbes puis phrases</button><button data-mode="listen-verbs">Verbes seuls</button><button data-mode="listen-phrases">Phrases seules</button><button data-mode="mixed">Révision des anciennes séries</button></div><div class="audio-setting"><label for="audio-duration">Durée</label><select id="audio-duration"><option value="10">10 minutes</option><option value="20" selected>20 minutes</option><option value="30">30 minutes</option></select></div><div class="audio-setting"><label for="audio-wait">Pause pour répéter</label><select id="audio-wait"><option value="5">5 secondes</option><option value="8" selected>8 secondes</option><option value="12">12 secondes</option></select></div><div class="audio-setting"><label for="audio-speed">Vitesse de la voix</label><select id="audio-speed"><option value="0.76">Lente</option><option value="0.88" selected>Normale douce</option><option value="1">Naturelle</option></select></div><button id="audio-start" class="audio-primary">▶ Commencer ma séance</button><p class="audio-caption">La voix utilise le moteur vocal disponible sur ton iPhone. Laisse Safari ouvert et le téléphone déverrouillé pendant la lecture : la voix peut s'arrêter si l'écran s'éteint.</p></div><div class="audio-card" id="audio-playback" hidden><div style="display:flex;justify-content:space-between;gap:6px;align-items:center"><span id="audio-counter" class="audio-pill">Question 1</span><span id="audio-clock" class="audio-caption">20:00</span></div><div class="audio-progress"><div id="audio-bar"></div></div><div class="audio-visual" style="margin-top:15px"><div id="audio-phase" class="audio-caption">Préparation…</div><div class="audio-big" id="audio-question" lang="he" dir="auto">🎧</div><div id="audio-answer" class="audio-subtle" hidden><strong>Réponse</strong><div id="audio-translation" style="font-size:20px;margin-top:7px"></div><div id="audio-memo" class="audio-ph"></div></div></div><p id="audio-status" class="audio-status" aria-live="polite"></p><div class="audio-control-row"><button id="audio-pause" class="audio-primary">⏸ Pause</button><button id="audio-next" class="audio-secondary">⏭ Suivant</button></div><button id="audio-stop" class="audio-secondary">■ Terminer ma séance</button><p class="audio-caption">Tu peux écouter ou répéter pendant la pause.</p></div><div class="audio-card" id="audio-end" hidden><h3>🌸 Séance terminée !</h3><p id="audio-summary"></p><button id="audio-again" class="audio-primary">Refaire une séance</button></div></div></section>`;
+<div id="oral-correction" class="audio-subtle" hidden><div id="oral-expected" class="audio-big" dir="rtl" lang="he"></div><div id="oral-phonetic" class="audio-ph"></div></div>
+<button id="oral-next" class="audio-primary" hidden>Question suivante</button><button id="oral-stop" class="audio-secondary" hidden>Terminer la séance</button></div><div class="audio-card" id="audio-setup"><strong>Qu’est-ce que tu veux écouter ?</strong><p class="audio-caption">L’audio s’enchaîne tout seul, avec des pauses pour répéter.</p><div class="audio-grid" id="audio-modes"><button class="active" data-mode="lesson">Verbes puis phrases</button><button data-mode="listen-verbs">Verbes seuls</button><button data-mode="listen-phrases">Phrases seules</button><button data-mode="mixed">Révision des anciennes séries</button></div><div class="audio-setting"><label for="audio-duration">Durée</label><select id="audio-duration"><option value="10">10 minutes</option><option value="20" selected>20 minutes</option><option value="30">30 minutes</option></select></div><div class="audio-setting"><label for="audio-wait">Pause pour répéter</label><select id="audio-wait"><option value="5">5 secondes</option><option value="8" selected>8 secondes</option><option value="12">12 secondes</option></select></div><div class="audio-setting"><label for="audio-speed">Vitesse de la voix</label><select id="audio-speed"><option value="0.76">Lente</option><option value="0.88" selected>Normale douce</option><option value="1">Naturelle</option></select></div><button id="audio-start" class="audio-primary">▶ Commencer ma séance</button><p class="audio-caption">La voix utilise le moteur vocal disponible sur ton iPhone. Laisse Safari ouvert et le téléphone déverrouillé pendant la lecture : la voix peut s'arrêter si l'écran s'éteint.</p></div><div class="audio-card" id="audio-playback" hidden><div style="display:flex;justify-content:space-between;gap:6px;align-items:center"><span id="audio-counter" class="audio-pill">Question 1</span><span id="audio-clock" class="audio-caption">20:00</span></div><div class="audio-progress"><div id="audio-bar"></div></div><div class="audio-visual" style="margin-top:15px"><div id="audio-phase" class="audio-caption">Préparation…</div><div class="audio-big" id="audio-question" lang="he" dir="auto">🎧</div><div id="audio-answer" class="audio-subtle" hidden><strong>Réponse</strong><div id="audio-translation" style="font-size:20px;margin-top:7px"></div><div id="audio-memo" class="audio-ph"></div></div></div><p id="audio-status" class="audio-status" aria-live="polite"></p><div class="audio-control-row"><button id="audio-pause" class="audio-primary">⏸ Pause</button><button id="audio-next" class="audio-secondary">⏭ Suivant</button></div><button id="audio-stop" class="audio-secondary">■ Terminer ma séance</button><p class="audio-caption">Tu peux écouter ou répéter pendant la pause.</p></div><div class="audio-card" id="audio-end" hidden><h3>🌸 Séance terminée !</h3><p id="audio-summary"></p><button id="audio-again" class="audio-primary">Refaire une séance</button></div></div></section>`;
 const holder=document.createElement('div');holder.innerHTML=html;while(holder.firstChild)document.body.appendChild(holder.firstChild);
 const $=id=>document.getElementById(id), panel=$('audio-panel');
 let mode='lesson',state='idle',round=0,started=0,ends=0,taskSerial=0,activeUtterance=null,waitTimer=0,clockTimer=0,delayResolve=null,lastIds=[],wake=null;
@@ -777,50 +776,141 @@ const lesson = lessonRows.map(([he, ph, fr, example, ef]) => {
 store.oralHits ??= {};
 const known = entry => entry.aliases.some(word => store.known[word.id]);
 const run = $('oral-practice');
+const SpeechRecognitionAPI = window.SpeechRecognition || window.webkitSpeechRecognition;
+const canSpeak = () => SpeechRecognitionAPI && window.isSecureContext && 'speechSynthesis' in window;
 let practiceKind, queue = [], current, recognition, answered = false;
+let session = 0, automatic = false, listening = false, responseTimer, restartTimer;
+let releaseVoice, practiceWake, micRestarts = 0;
+
 function stopMic() {
   const active = recognition;
   recognition = null;
   if (active) { try { active.abort(); } catch {} }
 }
-function sayPrompt() {
-  if (current) say($('oral-prompt').textContent, 'fr-FR');
+function stopPractice() {
+  session++;
+  automatic = listening = false;
+  clearTimeout(responseTimer);
+  clearTimeout(restartTimer);
+  stopMic();
+  if (releaseVoice) releaseVoice();
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
+  if (practiceWake) {
+    practiceWake.release().catch(() => {});
+    practiceWake = null;
+  }
+  $('oral-stop').hidden = true;
 }
 function say(message, lang) {
-  if (!('speechSynthesis' in window)) return;
-  speechSynthesis.cancel();
-  const voice = new SpeechSynthesisUtterance(message);
-  voice.lang = lang;
-  voice.rate = .88;
-  const selected = speechSynthesis.getVoices().find(v => v.lang.startsWith(lang.slice(0, 2)));
-  if (selected) voice.voice = selected;
-  speechSynthesis.speak(voice);
+  return new Promise(resolve => {
+    if (!('speechSynthesis' in window)) { resolve(); return; }
+    const voice = new SpeechSynthesisUtterance(message);
+    voice.lang = lang;
+    voice.rate = .88;
+    const selected = speechSynthesis.getVoices().find(v => v.lang.startsWith(lang.slice(0, 2)));
+    if (selected) voice.voice = selected;
+    const done = () => {
+      clearTimeout(timer);
+      if (releaseVoice === done) releaseVoice = null;
+      resolve();
+    };
+    const timer = setTimeout(() => { speechSynthesis.cancel(); done(); }, 12000);
+    releaseVoice = done;
+    voice.onend = voice.onerror = done;
+    try { speechSynthesis.speak(voice); } catch { done(); }
+  });
 }
-function practiceNext() {
-  stopMic();
+async function practiceNext() {
+  const token = session;
+  listening = false;
   current = queue.shift();
   answered = false;
   $('oral-question').hidden = !current;
-  $('oral-feedback').textContent = current ? '' : practiceKind === 'phrases' ? 'Série de phrases terminée.' : 'Tous les verbes de cette série sont dans « Je connais déjà ». Tu peux les revoir dans Phrases.';
+  const end = practiceKind === 'phrases' ? 'Série de phrases terminée.' :
+    'Tous les verbes de cette série sont dans « Je connais déjà ». Tu peux les revoir dans Phrases.';
+  $('oral-feedback').textContent = current ? '' : end;
   $('oral-answer').value = '';
   $('oral-validate').disabled = false;
-  $('oral-mic').disabled = !SpeechRecognitionAPI || !window.isSecureContext;
   $('oral-next').hidden = true;
   $('oral-correction').hidden = true;
-  if (!current) return;
+  if (!current) {
+    stopPractice();
+    await say(end, 'fr-FR');
+    return;
+  }
   $('oral-score').textContent = practiceKind === 'verbs' ? (store.oralHits[current.key] || 0) + '/2' : '';
   $('oral-prompt').textContent = practiceKind === 'verbs' ? current.fr : current.ef;
   $('oral-context').textContent = practiceKind === 'verbs' ? '' : current.example.replace(current.key, '…');
-  sayPrompt();
+  await say($('oral-prompt').textContent, 'fr-FR');
+  if (token !== session || !automatic) return;
+  if (practiceKind === 'phrases') {
+    await say($('oral-context').textContent.replace('…', ' … '), 'he-IL');
+    if (token !== session || !automatic) return;
+  }
+  listening = true;
+  $('oral-feedback').textContent = 'Je t’écoute…';
+  responseTimer = setTimeout(() => checkResponse('', true), 12000);
+}
+function micFailure() {
+  stopPractice();
+  $('oral-question').hidden = true;
+  $('oral-feedback').textContent = 'Le micro s’est arrêté. Vérifie l’autorisation du micro dans Safari, puis relance la séance.';
+  say('Le micro s’est arrêté.', 'fr-FR');
+}
+function openMic(token, first = false) {
+  const mic = new SpeechRecognitionAPI();
+  recognition = mic;
+  mic.lang = 'he-IL';
+  mic.continuous = true;
+  mic.onstart = () => {
+    if (recognition === mic && first) practiceNext();
+  };
+  mic.onresult = event => {
+    if (recognition !== mic || !listening || token !== session) return;
+    for (let index = event.resultIndex; index < event.results.length; index++) {
+      const result = event.results[index];
+      if (!result.isFinal || !result[0].transcript.trim()) continue;
+      micRestarts = 0;
+      checkResponse(result[0].transcript);
+      break;
+    }
+  };
+  mic.onerror = event => {
+    if (recognition === mic && !['no-speech', 'aborted'].includes(event.error)) micFailure();
+  };
+  mic.onend = () => {
+    if (recognition !== mic || token !== session) return;
+    recognition = null;
+    if (++micRestarts > 3) { micFailure(); return; }
+    restartTimer = setTimeout(() => {
+      if (token === session) openMic(token, first && !current);
+    }, 350);
+  };
+  try { mic.start(); } catch { micFailure(); }
 }
 function practiceStart(kind) {
+  stopPractice();
   practiceKind = kind;
+  current = null;
+  automatic = Boolean(canSpeak());
+  $('oral-form').hidden = automatic;
+  $('oral-stop').hidden = false;
+  $('oral-question').hidden = true;
+  $('oral-next').hidden = true;
+  $('oral-correction').hidden = true;
   $('oral-verbs').classList.toggle('active', kind === 'verbs');
   $('oral-phrases').classList.toggle('active', kind === 'phrases');
-  $('oral-instruction').textContent = kind === 'verbs' ? 'Dis le verbe en hébreu.' : 'Complète la phrase en disant le verbe manquant en hébreu.';
-
+  $('oral-instruction').textContent = kind === 'verbs' ? 'Dis le verbe en hébreu.' : 'Dis le verbe manquant en hébreu.';
   queue = shuffle(kind === 'verbs' ? lesson.filter(entry => !known(entry)) : lesson);
-  practiceNext();
+  if (!automatic || !queue.length) { practiceNext(); return; }
+  const token = session;
+  micRestarts = 0;
+  $('oral-feedback').textContent = 'Ouverture du micro…';
+  openMic(token, true);
+  navigator.wakeLock?.request('screen').then(lock => {
+    if (session === token) practiceWake = lock;
+    else return lock.release();
+  }).catch(() => {});
 }
 function matchesVerb(entry, response) {
   return [entry.he, entry.key, ...entry.aliases.map(w => w.he)].some(value => canonical(value) === canonical(response));
@@ -828,14 +918,16 @@ function matchesVerb(entry, response) {
 function matchesResponse(entry, response) {
   return matchesVerb(entry, response) || (practiceKind === 'phrases' && canonical(entry.example) === canonical(response));
 }
-function checkResponse(response) {
-  if (!current || answered || !response.trim()) return;
-  stopMic();
+async function checkResponse(response, timedOut = false) {
+  if (!current || answered || (!timedOut && !response.trim())) return;
+  const token = session;
+  listening = false;
+  clearTimeout(responseTimer);
   answered = true;
   const entry = current;
   const verb = practiceKind === 'verbs';
   const expected = verb ? entry.he : entry.example;
-  const good = matchesResponse(entry, response);
+  const good = !timedOut && matchesResponse(entry, response);
   let message = '';
   if (verb) {
     if (good) {
@@ -863,49 +955,31 @@ function checkResponse(response) {
   $('oral-expected').textContent = expected;
   $('oral-phonetic').textContent = verb ? entry.ph : '';
   $('oral-correction').hidden = false;
-  $('oral-next').hidden = false;
-  $('oral-mic').disabled = true;
+  if (timedOut) $('oral-feedback').textContent = 'Je n’ai pas entendu de réponse.';
+  $('oral-next').hidden = automatic;
   $('oral-validate').disabled = true;
-  say(expected, 'he-IL');
+  if (automatic) {
+    const feedback = timedOut ? 'Je n’ai pas entendu de réponse.' :
+      good ? (verb && known(entry) ? 'Bravo, tu connais ce verbe.' : 'Bonne réponse.') :
+      'Ce n’est pas la réponse attendue.';
+    await say(feedback, 'fr-FR');
+    if (token !== session) return;
+  }
+  await say(expected, 'he-IL');
+  if (token === session && automatic) practiceNext();
 }
-const SpeechRecognitionAPI = window.SpeechRecognition || window.webkitSpeechRecognition;
-$('oral-mic').addEventListener('click', () => {
-  if (!SpeechRecognitionAPI || answered || recognition) return;
-  if ('speechSynthesis' in window) speechSynthesis.cancel();
-  const mic = new SpeechRecognitionAPI();
-  recognition = mic;
-  mic.lang = 'he-IL';
-  mic.onresult = event => {
-    if (recognition !== mic) return;
-    recognition = null;
-    const heard = event.results[0][0].transcript;
-    if (matchesResponse(current, heard)) { checkResponse(heard); return; }
-    $('oral-answer').value = heard;
-    $('oral-feedback').textContent = 'Vérifie ce que le micro a entendu, puis valide.';
-  };
-  mic.onerror = () => {
-    if (recognition !== mic) return;
-    recognition = null;
-    $('oral-feedback').textContent = 'Le micro n’a pas pu transcrire ta réponse. Réessaie ou saisis-la en hébreu.';
-  };
-  mic.onend = () => {
-    if (recognition !== mic) return;
-    recognition = null;
-    $('oral-feedback').textContent = 'Aucune réponse entendue. Tu peux réessayer.';
-  };
-  try { mic.start(); $('oral-feedback').textContent = 'Je t’écoute…'; }
-  catch { mic.onerror(); }
-});
 $('oral-form').addEventListener('submit', event => { event.preventDefault(); checkResponse($('oral-answer').value); });
 $('oral-next').onclick = practiceNext;
-$('oral-repeat').onclick = sayPrompt;
-$('oral-repeat-answer').onclick = () => say($('oral-expected').textContent, 'he-IL');
+$('oral-stop').onclick = () => {
+  stopPractice();
+  $('oral-question').hidden = $('oral-next').hidden = $('oral-correction').hidden = true;
+  $('oral-feedback').textContent = 'Séance terminée.';
+};
 $('oral-verbs').onclick = () => practiceStart('verbs');
 $('oral-phrases').onclick = () => practiceStart('phrases');
 $('oral-listen-tab').onclick = () => {
   if (run.hidden) return;
-  stopMic();
-  if ('speechSynthesis' in window) speechSynthesis.cancel();
+  stopPractice();
   run.hidden = true;
   $('audio-setup').hidden = false;
   $('audio-end').hidden = true;
@@ -913,6 +987,7 @@ $('oral-listen-tab').onclick = () => {
   $('oral-practice-tab').classList.remove('active');
 };
 $('oral-practice-tab').onclick = () => {
+  if (!run.hidden) return;
   exit();
   panel.hidden = false;
   $('audio-setup').hidden = true;
@@ -922,8 +997,8 @@ $('oral-practice-tab').onclick = () => {
   $('oral-question').hidden = true;
   $('oral-next').hidden = true;
   $('oral-correction').hidden = true;
-  $('oral-feedback').textContent = SpeechRecognitionAPI && window.isSecureContext
-    ? 'Choisis les verbes ou les phrases pour commencer.'
+  $('oral-feedback').textContent = canSpeak()
+    ? 'Choisis Verbes ou Phrases, puis autorise le micro si Safari te le demande. Tu peux ensuite poser ton téléphone et garder la page ouverte.'
     : 'Tu peux écrire ta réponse ici. Pour répondre au micro, ouvre l’application depuis une adresse HTTPS dans un navigateur compatible.';
 };
 
@@ -1082,7 +1157,7 @@ function start(){if(!('speechSynthesis' in window)){alert('La lecture vocale n�
 function pause(){if(state==='playing'){state='paused';pausedAt=Date.now();taskSerial++;silence();$('audio-pause').textContent='▶ Reprendre';changeStatus('⏸ En pause.');return}if(state==='paused'){ends+=Date.now()-pausedAt;pausedAt=0;state='playing';$('audio-pause').textContent='⏸ Pause';cursor=Math.max(0,cursor-1);round=Math.max(0,round-1);next()}}
 function finish(){state='idle';taskSerial++;silence();clearInterval(clockTimer);if(wake){try{wake.release()}catch(e){}wake=null}$('audio-playback').hidden=true;$('audio-end').hidden=false;$('audio-summary').textContent='Tu as écouté '+round+' mots ou phrases. Tu peux recommencer ou retourner à tes jeux habituels.'}
 function exit(){state='idle';taskSerial++;silence();clearInterval(clockTimer);if(wake){try{wake.release()}catch(e){}wake=null}panel.hidden=true;$('audio-playback').hidden=true;$('audio-end').hidden=true;$('audio-setup').hidden=false}
-$('audio-launch').addEventListener('click',()=>{panel.hidden=false;window.scrollTo(0,0)});$('audio-close').addEventListener('click',()=>{stopMic();run.hidden=true;exit();$('oral-listen-tab').classList.add('active');$('oral-practice-tab').classList.remove('active');render()});$('audio-modes').addEventListener('click',e=>{const b=e.target.closest('button[data-mode]');if(!b)return;mode=b.dataset.mode;$('audio-modes').querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b))});$('audio-start').addEventListener('click',start);$('audio-pause').addEventListener('click',pause);$('audio-next').addEventListener('click',()=>{if(state==='paused'){ends+=Date.now()-pausedAt;pausedAt=0;state='playing';$('audio-pause').textContent='⏸ Pause'}next()});$('audio-stop').addEventListener('click',finish);$('audio-again').addEventListener('click',()=>{$('audio-end').hidden=true;$('audio-setup').hidden=false});
+$('audio-launch').addEventListener('click',()=>{panel.hidden=false;window.scrollTo(0,0)});$('audio-close').addEventListener('click',()=>{stopPractice();run.hidden=true;exit();$('oral-listen-tab').classList.add('active');$('oral-practice-tab').classList.remove('active');render()});$('audio-modes').addEventListener('click',e=>{const b=e.target.closest('button[data-mode]');if(!b)return;mode=b.dataset.mode;$('audio-modes').querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b))});$('audio-start').addEventListener('click',start);$('audio-pause').addEventListener('click',pause);$('audio-next').addEventListener('click',()=>{if(state==='paused'){ends+=Date.now()-pausedAt;pausedAt=0;state='playing';$('audio-pause').textContent='⏸ Pause'}next()});$('audio-stop').addEventListener('click',finish);$('audio-again').addEventListener('click',()=>{$('audio-end').hidden=true;$('audio-setup').hidden=false});
 if('speechSynthesis' in window){voices();speechSynthesis.addEventListener?.('voiceschanged',voices)}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&state==='playing')lockScreen()});
 })();
